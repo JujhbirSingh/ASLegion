@@ -10,7 +10,7 @@
   cd
   then paste in your copied path, it should look something like this: cd "C:\Users\Sam\Downloads\ASLegion-main"
 6. Then type this to start legion:
-  powershell -ExecutionPolicy Bypass -File .\start.ps1
+  *powershell -ExecutionPolicy Bypass -File .\start.ps1*
 7. Open <http://localhost:8317> if it hasn't already opened (type or copy paste into browser)
 
 # I suggest doing this because, this genuinely has a brand new sophisticated physics and math simulation that I built, but it wasn't really optimized for servers with 200mb of ram, so if you REALLY want to test every single aspect of my website, I highly suggest doing this.
