@@ -1,0 +1,60 @@
+{
+  "case_id": "challenger",
+  "title": "Challenger STS-51-L",
+  "evidence_mode": "historical_records",
+  "time_reference": {
+    "t0_utc": "1986-01-28T16:38:00.010Z",
+    "note": "The Volume I sequence table counts from SRM ignition at 16:38:00.010 GMT. The Appendix O radar enclosure counts from 16:38:00 GMT. Times are stored as each source prints them; the 0.010 s difference is not corrected."
+  },
+  "sources": {
+    "v1ch3": { "title": "Rogers Commission Report, Volume I, Chapter III", "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm" },
+    "appo": { "title": "Rogers Commission Report, Volume III, Appendix O", "url": "https://www.nasa.gov/history/rogersrep/v3appo.htm" },
+    "appoe2": { "title": "Appendix O, Enclosure 2: radar data analysis", "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm" },
+    "appoe3": { "title": "Appendix O, Enclosure 3: radar analysis figures and tables", "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm" }
+  },
+  "events": [
+    { "id": "ch-ev-ignition", "record_type": "timeline_event", "t_s": 0.0, "label": "SRM ignition command", "source": "v1ch3", "locator": "Sequence table, pp. O37-O39 markers" },
+    { "id": "ch-ev-smoke", "record_type": "timeline_event", "t_s": 0.678, "label": "Confirmed smoke above field joint, right SRM", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-flame", "record_type": "timeline_event", "t_s": 58.788, "label": "First evidence of flame, right SRM", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-plume", "record_type": "timeline_event", "t_s": 59.262, "label": "Continuous well-defined plume", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-lh2-leak", "record_type": "timeline_event", "t_s": 64.66, "label": "Plume shape change; hydrogen tank leak", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-yaw", "record_type": "timeline_event", "t_s": 72.204, "label": "Divergent yaw rates between boosters begin", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-tank", "record_type": "breakup_event", "t_s": 73.124, "label": "Hydrogen tank failure: white pattern on tank aft dome", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-flash", "record_type": "breakup_event", "t_s": 73.282, "label": "First intense white flash at SRB forward attach point", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-last-rf", "record_type": "timeline_event", "t_s": 74.13, "label": "Last radio-frequency signal from Orbiter", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-nosecap", "record_type": "breakup_event", "t_s": 76.437, "label": "Right SRB nose cap separation / chute deployment", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-destruct-r", "record_type": "breakup_event", "t_s": 110.25, "label": "Right SRB range-safety destruct", "source": "v1ch3", "locator": "Sequence table" },
+    { "id": "ch-ev-destruct-l", "record_type": "breakup_event", "t_s": 110.252, "label": "Left SRB range-safety destruct", "source": "v1ch3", "locator": "Sequence table" }
+  ],
+  "path_points": [
+    { "id": "ch-path-a-73", "record_type": "vehicle_path_point", "subject": "Right SRB (radar object A)", "t_s": 73.2, "altitude_ft": 50800, "lat": null, "lon": null, "label": "Mishap", "source": "appoe2", "locator": "Table 2, p. O158" },
+    { "id": "ch-path-a-110", "record_type": "vehicle_path_point", "subject": "Right SRB (radar object A)", "t_s": 110.3, "altitude_ft": 101300, "lat": null, "lon": null, "label": "Destruct", "source": "appoe2", "locator": "Table 2, p. O158" },
+    { "id": "ch-path-a-113", "record_type": "vehicle_path_point", "subject": "Right SRB (radar object A)", "t_s": 113.0, "altitude_ft": 104000, "lat": null, "lon": null, "label": "Break-up", "source": "appoe2", "locator": "Table 2, p. O158" },
+    { "id": "ch-path-a-146", "record_type": "vehicle_path_point", "subject": "Right SRB (radar object A)", "t_s": 146.3, "altitude_ft": 122400, "lat": null, "lon": null, "label": "Apogee", "source": "appoe2", "locator": "Table 2, p. O158" }
+  ],
+  "impact_estimates": [
+    { "id": "ch-imp-R", "map_id": "R", "t_s": 286, "lat_dms": "28 49 09.5 N", "lon_dms": "79 52 28.6 W", "ellipse": { "semi_major_nm": 0.006, "semi_minor_nm": 0.004, "major_axis_azimuth_deg": 158 }, "label": "Right SRB aft section", "evidence": "Radar and optics. Identification confirmed by underwater photographs. Enclosure 2 lists the same object as A at 28 49 10 N, 79 52 29 W.", "source": "appoe3", "locator": "Table 1, p. O170" },
+    { "id": "ch-imp-RA", "map_id": "RA", "t_s": 402, "lat_dms": "28 43 41.9 N", "lon_dms": "80 04 26.9 W", "ellipse": { "semi_major_nm": 1.4, "semi_minor_nm": 0.1, "major_axis_azimuth_deg": 61 }, "label": "Right SRB fragment RA", "evidence": "Optics observations and radar transformations.", "source": "appoe3", "locator": "Table 1, p. O170" },
+    { "id": "ch-imp-RB", "map_id": "RB", "t_s": 511, "lat_dms": "28 41 25.8 N", "lon_dms": "80 07 23.2 W", "ellipse": { "semi_major_nm": 2.1, "semi_minor_nm": 0.2, "major_axis_azimuth_deg": 53 }, "label": "Right SRB fragment RB", "evidence": "No confirmation entry printed.", "source": "appoe3", "locator": "Table 1, p. O170" },
+    { "id": "ch-imp-RC", "map_id": "RC", "t_s": 464, "lat_dms": "28 42 19.1 N", "lon_dms": "80 06 32.4 W", "ellipse": { "semi_major_nm": 3.3, "semi_minor_nm": 0.3, "major_axis_azimuth_deg": 59 }, "label": "Right SRB fragment RC", "evidence": "No confirmation entry printed.", "source": "appoe3", "locator": "Table 1, p. O170" },
+    { "id": "ch-imp-RD", "map_id": "RD", "t_s": 398, "lat_dms": "28 36 09.0 N", "lon_dms": "80 16 18.2 W", "ellipse": { "semi_major_nm": 7.9, "semi_minor_nm": 6.0, "major_axis_azimuth_deg": 62 }, "label": "Right SRB fragment RD", "evidence": "Separation recorded in radar data.", "source": "appoe3", "locator": "Table 1, p. O170" },
+    { "id": "ch-imp-B", "map_id": "B", "t_s": 319, "lat_dms": "28 38 23 N", "lon_dms": "80 16 58 W", "circular_error_as_printed": "1.0", "label": "Radar object B, smoking object", "evidence": "Table 1 prints T+319; section 4.2 of the same enclosure says about T+391.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-C", "map_id": "C", "t_s": 543, "lat_dms": "28 40 12 N", "lon_dms": "80 07 28 W", "circular_error_as_printed": "1.0", "label": "Radar object C", "evidence": "Not visible.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-D", "map_id": "D", "t_s": 207, "lat_dms": "28 39 01 N", "lon_dms": "80 16 44 W", "circular_error_as_printed": "1.0", "label": "Radar object D, 5-meter size", "evidence": "Radar 19.17.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-F", "map_id": "F", "t_s": 888, "lat_dms": "28 38 54 N", "lon_dms": "80 02 11 W", "circular_error_as_printed": "2.0", "label": "Radar object F, small chute", "evidence": "Radar 0.14.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-G", "map_id": "G", "t_s": 1487, "lat_dms": "28 36 01 N", "lon_dms": "79 55 00 W", "circular_error_as_printed": "1.0", "label": "Radar object G, large chute", "evidence": "Tracked nearly to impact.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-H", "map_id": "H", "t_s": 2583, "lat_dms": "28 30 16 N", "lon_dms": "79 33 35 W", "circular_error_as_printed": "50.0", "label": "Radar object H", "evidence": "The source says a 223-second extrapolation reduced accuracy.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-I", "map_id": "I", "t_s": 730, "lat_dms": "28 42 59 N", "lon_dms": "79 59 08 W", "circular_error_as_printed": "60.0", "label": "Radar object I", "evidence": "Extrapolated 277 seconds from 37,000 ft.", "source": "appoe2", "locator": "Table 1, p. O157" },
+    { "id": "ch-imp-K", "map_id": "K", "t_s": 212, "lat_dms": "28 38 58 N", "lon_dms": "80 16 33 W", "circular_error_as_printed": "4.0", "label": "Radar object K", "evidence": "The source calls this track doubtful.", "source": "appoe2", "locator": "Table 1, p. O157" }
+  ],
+  "recovery_points": [],
+  "search_areas": [
+    { "id": "ch-search-initial", "record_type": "search_area", "label": "Initial underwater search area", "geometry": null, "description": "Parallelogram 10 by 25 miles, 5 miles on each side of the major radar tracks; later expanded to 480 square nautical miles. No corner coordinates are printed, so no outline is drawn.", "source": "appo", "locator": "Section V.C.2" }
+  ],
+  "data_gaps": [
+    "The pages read describe recovered contacts without printing coordinates, so no recovery point is mapped.",
+    "Object A path points have printed altitudes and times but no printed latitude or longitude.",
+    "The circular error column in Enclosure 2, Table 1 has no clearly printed unit and is shown as printed.",
+    "Enclosure 5 of Appendix O could not be retrieved and has not been checked."
+  ]
+}

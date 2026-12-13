@@ -1,0 +1,1245 @@
+{
+ "source": "GCAT, J. McDowell, planet4589.org/space/gcat, CC BY",
+ "updated": "Updated 2026 Dec 11 2305:08",
+ "launches": 7472,
+ "sites": [
+  {
+   "id": "plesetsk",
+   "name": "Plesetsk",
+   "country": "Russia",
+   "kind": "ground",
+   "lat_deg": 62.9,
+   "lon_deg": 40.5,
+   "error_deg": 0.02,
+   "launches": 1691,
+   "first": "1966 Mar 17",
+   "last": "2026 Dec 11",
+   "last_year": 2026,
+   "rockets": [
+    "Soyuz-2-1B",
+    "Rokot",
+    "Kosmos 11K65M"
+   ],
+   "codes": [
+    "GIK-1",
+    "NIIP-53",
+    "GNIIPV",
+    "GNIIP"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "baikonur",
+   "name": "Baikonur",
+   "country": "Kazakhstan",
+   "kind": "ground",
+   "lat_deg": 46.0,
+   "lon_deg": 63.0,
+   "error_deg": 0.02,
+   "launches": 1561,
+   "first": "1957 Oct 4",
+   "last": "2026 Nov 24",
+   "last_year": 2026,
+   "rockets": [
+    "Proton-M/Briz-M",
+    "Soyuz-2-1A",
+    "Soyuz-FG"
+   ],
+   "codes": [
+    "GIK-5",
+    "NIIP-5"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "cape-canaveral",
+   "name": "Cape Canaveral",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 28.46,
+   "lon_deg": -80.54,
+   "error_deg": 0.05,
+   "launches": 1118,
+   "first": "1957 Dec 6",
+   "last": "2026 Dec 4",
+   "last_year": 2026,
+   "rockets": [
+    "Falcon 9",
+    "Atlas V 551",
+    "New Glenn 7x2"
+   ],
+   "codes": [
+    "CC",
+    "SPFLA",
+    "SPFL"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "vandenberg",
+   "name": "Vandenberg",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 34.63,
+   "lon_deg": -120.61,
+   "error_deg": 0.02,
+   "launches": 949,
+   "first": "1959 Jan 21",
+   "last": "2026 Dec 11",
+   "last_year": 2026,
+   "rockets": [
+    "Falcon 9",
+    "Firefly Alpha",
+    "Minotaur IV"
+   ],
+   "codes": [
+    "VSFBS",
+    "VS",
+    "V",
+    "VSFB",
+    "PA"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "guiana-space-centre-kourou",
+   "name": "Guiana Space Centre, Kourou",
+   "country": "French Guiana",
+   "kind": "ground",
+   "lat_deg": 5.2333,
+   "lon_deg": -52.7517,
+   "error_deg": 0.02,
+   "launches": 337,
+   "first": "1970 Mar 10",
+   "last": "2026 Nov 24",
+   "last_year": 2026,
+   "rockets": [
+    "Ariane 5ECA",
+    "Vega",
+    "Soyuz-ST-B"
+   ],
+   "codes": [
+    "CSG"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "jiuquan",
+   "name": "Jiuquan",
+   "country": "China",
+   "kind": "ground",
+   "lat_deg": 41.31,
+   "lon_deg": 100.31,
+   "error_deg": 0.04,
+   "launches": 307,
+   "first": "1970 Apr 24",
+   "last": "2026 Dec 9",
+   "last_year": 2026,
+   "rockets": [
+    "Chang Zheng 2D",
+    "Chang Zheng 4C",
+    "Kuaizhou-1A"
+   ],
+   "codes": [
+    "JQ"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "kennedy-space-center",
+   "name": "Kennedy Space Center",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 28.6083,
+   "lon_deg": -80.6041,
+   "error_deg": 0.0001,
+   "launches": 287,
+   "first": "1967 Nov 9",
+   "last": "2026 Oct 2",
+   "last_year": 2026,
+   "rockets": [
+    "Falcon 9",
+    "Space Shuttle",
+    "Falcon Heavy"
+   ],
+   "codes": [
+    "KSC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "xichang",
+   "name": "Xichang",
+   "country": "China",
+   "kind": "ground",
+   "lat_deg": 28.2472,
+   "lon_deg": 102.0291,
+   "error_deg": 0.0001,
+   "launches": 244,
+   "first": "1984 Jan 29",
+   "last": "2026 Nov 26",
+   "last_year": 2026,
+   "rockets": [
+    "Chang Zheng 3B",
+    "Chang Zheng 2D",
+    "Chang Zheng 2C"
+   ],
+   "codes": [
+    "XSC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "taiyuan",
+   "name": "Taiyuan",
+   "country": "China",
+   "kind": "ground",
+   "lat_deg": 38.85,
+   "lon_deg": 111.6,
+   "error_deg": 0.1,
+   "launches": 167,
+   "first": "1988 Sep 6",
+   "last": "2026 Dec 11",
+   "last_year": 2026,
+   "rockets": [
+    "Chang Zheng 4B",
+    "Chang Zheng 6A",
+    "Chang Zheng 4C"
+   ],
+   "codes": [
+    "TYSC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "satish-dhawan-sriharikota",
+   "name": "Satish Dhawan, Sriharikota",
+   "country": "India",
+   "kind": "ground",
+   "lat_deg": 13.621,
+   "lon_deg": 80.303,
+   "error_deg": 0.02,
+   "launches": 104,
+   "first": "1979 Aug 10",
+   "last": "2026 Oct 30",
+   "last_year": 2026,
+   "rockets": [
+    "PSLV",
+    "PSLV-XL",
+    "GSLV Mk II"
+   ],
+   "codes": [
+    "SHAR",
+    "SDSC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "kapustin-yar",
+   "name": "Kapustin Yar",
+   "country": "Russia",
+   "kind": "ground",
+   "lat_deg": 48.5,
+   "lon_deg": 45.8,
+   "error_deg": 0.1,
+   "launches": 101,
+   "first": "1961 Oct 27",
+   "last": "2008 Jun 19",
+   "last_year": 2008,
+   "rockets": [
+    "Kosmos 63S1",
+    "Kosmos 11K63",
+    "Kosmos 11K65M"
+   ],
+   "codes": [
+    "GTsP-4",
+    "GTsMP-4"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "tanegashima",
+   "name": "Tanegashima",
+   "country": "Japan",
+   "kind": "ground",
+   "lat_deg": 30.4,
+   "lon_deg": 130.97,
+   "error_deg": 0.02,
+   "launches": 100,
+   "first": "1975 Sep 9",
+   "last": "2026 Oct 19",
+   "last_year": 2026,
+   "rockets": [
+    "H-IIA 202",
+    "H-1",
+    "H-IIB"
+   ],
+   "codes": [
+    "TNSC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "mahia-peninsula",
+   "name": "Mahia Peninsula",
+   "country": "New Zealand",
+   "kind": "ground",
+   "lat_deg": -39.2609,
+   "lon_deg": 177.8655,
+   "error_deg": 0.0001,
+   "launches": 88,
+   "first": "2017 May 25",
+   "last": "2026 Nov 27",
+   "last_year": 2026,
+   "rockets": [
+    "Electron"
+   ],
+   "codes": [
+    "MAHIA"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "wallops-island",
+   "name": "Wallops Island",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 37.83,
+   "lon_deg": -75.48,
+   "error_deg": 0.02,
+   "launches": 59,
+   "first": "1960 Dec 4",
+   "last": "2026 Jun 11",
+   "last_year": 2026,
+   "rockets": [
+    "Antares 230+",
+    "Minotaur I",
+    "Scout X-4"
+   ],
+   "codes": [
+    "MARS",
+    "WI",
+    "WIMB"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "wenchang",
+   "name": "Wenchang",
+   "country": "China",
+   "kind": "ground",
+   "lat_deg": 19.6142,
+   "lon_deg": 110.9511,
+   "error_deg": 0.0001,
+   "launches": 51,
+   "first": "2016 Jun 25",
+   "last": "2026 Aug 10",
+   "last_year": 2026,
+   "rockets": [
+    "Chang Zheng 7A",
+    "Chang Zheng 7",
+    "Chang Zheng 5"
+   ],
+   "codes": [
+    "WEN"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "uchinoura-kagoshima",
+   "name": "Uchinoura (Kagoshima)",
+   "country": "Japan",
+   "kind": "ground",
+   "lat_deg": 31.25,
+   "lon_deg": 131.079,
+   "error_deg": 0.001,
+   "launches": 43,
+   "first": "1966 Sep 26",
+   "last": "2022 Oct 12",
+   "last_year": 2022,
+   "rockets": [
+    "Mu-3S-II",
+    "M-V",
+    "Epsilon"
+   ],
+   "codes": [
+    "USC",
+    "KASC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "sea-launch-area-kiritimati",
+   "name": "Sea Launch area, Kiritimati",
+   "country": "Pacific Ocean",
+   "kind": "sea",
+   "lat_deg": 0.0,
+   "lon_deg": -154.0,
+   "error_deg": 0.05,
+   "launches": 36,
+   "first": "1999 Mar 28",
+   "last": "2014 May 26",
+   "last_year": 2014,
+   "rockets": [
+    "Zenit-3SL"
+   ],
+   "codes": [
+    "KLA"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "hainan-commercial-launch-site",
+   "name": "Hainan Commercial Launch Site",
+   "country": "China",
+   "kind": "ground",
+   "lat_deg": 19.5968,
+   "lon_deg": 110.9308,
+   "error_deg": 0.0001,
+   "launches": 27,
+   "first": "2024 Nov 30",
+   "last": "2026 Nov 20",
+   "last_year": 2026,
+   "rockets": [
+    "Chang Zheng 8A",
+    "Chang Zheng 12",
+    "Chang Zheng 8"
+   ],
+   "codes": [
+    "HCSLS"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "vostochny",
+   "name": "Vostochny",
+   "country": "Russia",
+   "kind": "ground",
+   "lat_deg": 51.7,
+   "lon_deg": 128.0,
+   "error_deg": 0.5,
+   "launches": 22,
+   "first": "2016 Apr 28",
+   "last": "2026 Nov 14",
+   "last_year": 2026,
+   "rockets": [
+    "Soyuz-2-1B",
+    "Soyuz-2-1A",
+    "Angara A5/Orion"
+   ],
+   "codes": [
+    "VOST"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "yellow-sea-launch-zone",
+   "name": "Yellow Sea launch zone",
+   "country": "China",
+   "kind": "sea",
+   "lat_deg": 34.9,
+   "lon_deg": 121.19,
+   "error_deg": 0.01,
+   "launches": 21,
+   "first": "2019 Jun 5",
+   "last": "2026 Oct 21",
+   "last_year": 2026,
+   "rockets": [
+    "Jielong-3",
+    "Gushenxing 1",
+    "Chang Zheng 11"
+   ],
+   "codes": [
+    "HHAI"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "semnan",
+   "name": "Semnan",
+   "country": "Iran",
+   "kind": "ground",
+   "lat_deg": 35.2347,
+   "lon_deg": 53.921,
+   "error_deg": 0.0002,
+   "launches": 16,
+   "first": "2008 Aug 16",
+   "last": "2025 Sep 18",
+   "last_year": 2025,
+   "rockets": [
+    "Safir",
+    "Simorgh",
+    "Zoljanah"
+   ],
+   "codes": [
+    "SEM"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "palmachim",
+   "name": "Palmachim",
+   "country": "Israel",
+   "kind": "ground",
+   "lat_deg": 31.9,
+   "lon_deg": 34.7,
+   "error_deg": 0.02,
+   "launches": 13,
+   "first": "1988 Sep 19",
+   "last": "2025 Sep 2",
+   "last_year": 2025,
+   "rockets": [
+    "Shavit 2",
+    "Shavit 1",
+    "Shavit"
+   ],
+   "codes": [
+    "PALB"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "starbase",
+   "name": "Starbase",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 25.9964,
+   "lon_deg": -97.1536,
+   "error_deg": 0.001,
+   "launches": 12,
+   "first": "2024 Jun 6",
+   "last": "2026 Nov 13",
+   "last_year": 2026,
+   "rockets": [
+    "Starship V2",
+    "Starship V3",
+    "Starship V1.0"
+   ],
+   "codes": [
+    "STB"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "kwajalein-and-omelek",
+   "name": "Kwajalein and Omelek",
+   "country": "Marshall Islands",
+   "kind": "ground",
+   "lat_deg": 8.9917,
+   "lon_deg": 167.72,
+   "error_deg": 0.02,
+   "launches": 10,
+   "first": "2000 Oct 9",
+   "last": "2026 Jul 3",
+   "last_year": 2026,
+   "rockets": [
+    "Falcon 1",
+    "Pegasus XL",
+    "Pegasus H"
+   ],
+   "codes": [
+    "KMR"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "yasny-dombarovsky",
+   "name": "Yasny (Dombarovsky)",
+   "country": "Russia",
+   "kind": "ground",
+   "lat_deg": 50.75,
+   "lon_deg": 59.5,
+   "error_deg": 0.25,
+   "launches": 10,
+   "first": "2006 Jul 12",
+   "last": "2015 Mar 25",
+   "last_year": 2015,
+   "rockets": [
+    "Dnepr"
+   ],
+   "codes": [
+    "YAS"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "kodiak-alaska",
+   "name": "Kodiak, Alaska",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 57.4359,
+   "lon_deg": -152.3378,
+   "error_deg": 0.0002,
+   "launches": 9,
+   "first": "2001 Sep 30",
+   "last": "2023 Jan 10",
+   "last_year": 2023,
+   "rockets": [
+    "Astra Rocket 3.3",
+    "Athena-1",
+    "Minotaur IV"
+   ],
+   "codes": [
+    "PSCA",
+    "KLC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "san-marco-platform",
+   "name": "San Marco platform",
+   "country": "Kenya",
+   "kind": "ground",
+   "lat_deg": -2.9408,
+   "lon_deg": 40.2134,
+   "error_deg": 0.0002,
+   "launches": 9,
+   "first": "1967 Apr 26",
+   "last": "1988 Mar 25",
+   "last_year": 1988,
+   "rockets": [
+    "Scout B",
+    "Scout D-1",
+    "Scout B-1"
+   ],
+   "codes": [
+    "SMLC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "naro",
+   "name": "Naro",
+   "country": "South Korea",
+   "kind": "ground",
+   "lat_deg": 34.4318,
+   "lon_deg": 127.5363,
+   "error_deg": 0.0005,
+   "launches": 8,
+   "first": "2009 Aug 25",
+   "last": "2026 Oct 7",
+   "last_year": 2026,
+   "rockets": [
+    "Nuri",
+    "Naro-1"
+   ],
+   "codes": [
+    "NARO"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "yangjiang-sea-launch-area",
+   "name": "Yangjiang sea launch area",
+   "country": "China",
+   "kind": "sea",
+   "lat_deg": 21.28,
+   "lon_deg": 112.0,
+   "error_deg": 0.01,
+   "launches": 7,
+   "first": "2023 Dec 5",
+   "last": "2026 Dec 1",
+   "last_year": 2026,
+   "rockets": [
+    "Jielong-3",
+    "Chang Zheng 11",
+    "Yinli-1"
+   ],
+   "codes": [
+    "YJ"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "sohae",
+   "name": "Sohae",
+   "country": "North Korea",
+   "kind": "ground",
+   "lat_deg": 39.66,
+   "lon_deg": 124.706,
+   "error_deg": 0.1,
+   "launches": 7,
+   "first": "2012 Apr 12",
+   "last": "2024 May 27",
+   "last_year": 2024,
+   "rockets": [
+    "Cheonlima-1",
+    "Unha-3",
+    "Kwangmyongsong"
+   ],
+   "codes": [
+    "SOHAE"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "china-lake",
+   "name": "China Lake",
+   "country": "United States",
+   "kind": "air",
+   "lat_deg": 35.58,
+   "lon_deg": -117.17,
+   "error_deg": 0.02,
+   "launches": 6,
+   "first": "1958 Jul 25",
+   "last": "1958 Aug 28",
+   "last_year": 1958,
+   "rockets": [
+    "NOTS EV1"
+   ],
+   "codes": [
+    "NOTS"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "shahroud",
+   "name": "Shahroud",
+   "country": "Iran",
+   "kind": "ground",
+   "lat_deg": 36.23,
+   "lon_deg": 55.33,
+   "error_deg": 0.01,
+   "launches": 6,
+   "first": "2020 Apr 22",
+   "last": "2024 Sep 14",
+   "last_year": 2024,
+   "rockets": [
+    "Qased",
+    "Qaem-100"
+   ],
+   "codes": [
+    "SHAHR"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "woomera",
+   "name": "Woomera",
+   "country": "Australia",
+   "kind": "ground",
+   "lat_deg": -30.925,
+   "lon_deg": 136.5,
+   "error_deg": 0.002,
+   "launches": 6,
+   "first": "1967 Nov 29",
+   "last": "1971 Oct 28",
+   "last_year": 1971,
+   "rockets": [
+    "Europa I",
+    "Black Arrow",
+    "SPARTA"
+   ],
+   "codes": [
+    "WOO"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "edwards-air-force-base",
+   "name": "Edwards Air Force Base",
+   "country": "United States",
+   "kind": "air",
+   "lat_deg": 34.9,
+   "lon_deg": -117.8,
+   "error_deg": 0.1,
+   "launches": 5,
+   "first": "1990 Apr 5",
+   "last": "1994 Aug 3",
+   "last_year": 1994,
+   "rockets": [
+    "Pegasus",
+    "Pegasus/HAPS"
+   ],
+   "codes": [
+    "EAFB"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "mojave",
+   "name": "Mojave",
+   "country": "United States",
+   "kind": "air",
+   "lat_deg": 35.0487,
+   "lon_deg": -118.1357,
+   "error_deg": 0.001,
+   "launches": 5,
+   "first": "2020 May 25",
+   "last": "2022 Jul 2",
+   "last_year": 2022,
+   "rockets": [
+    "LauncherOne"
+   ],
+   "codes": [
+    "MHV"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "svobodny",
+   "name": "Svobodny",
+   "country": "Russia",
+   "kind": "ground",
+   "lat_deg": 51.79,
+   "lon_deg": 128.19,
+   "error_deg": 0.02,
+   "launches": 5,
+   "first": "1997 Mar 4",
+   "last": "2006 Apr 25",
+   "last_year": 2006,
+   "rockets": [
+    "Start-1",
+    "Start-1.2"
+   ],
+   "codes": [
+    "GIK-2"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "alc-ntara",
+   "name": "Alcântara",
+   "country": "Brazil",
+   "kind": "ground",
+   "lat_deg": -2.317,
+   "lon_deg": -44.3671,
+   "error_deg": 0.001,
+   "launches": 4,
+   "first": "1997 Nov 2",
+   "last": "2025 Dec 23",
+   "last_year": 2025,
+   "rockets": [
+    "VLS-1",
+    "HANBIT-NANO"
+   ],
+   "codes": [
+    "ALCA"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "hammaguir",
+   "name": "Hammaguir",
+   "country": "Algeria",
+   "kind": "ground",
+   "lat_deg": 30.887,
+   "lon_deg": -3.083,
+   "error_deg": 0.02,
+   "launches": 4,
+   "first": "1965 Nov 26",
+   "last": "1967 Feb 15",
+   "last_year": 1967,
+   "rockets": [
+    "Diamant A"
+   ],
+   "codes": [
+    "HMG"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "barents-sea-submarines",
+   "name": "Barents Sea submarines",
+   "country": "Russia",
+   "kind": "sea",
+   "lat_deg": 70.0,
+   "lon_deg": 34.0,
+   "error_deg": 0.5,
+   "launches": 3,
+   "first": "1998 Jul 7",
+   "last": "2006 May 26",
+   "last_year": 2006,
+   "rockets": [
+    "Shtil'-1",
+    "Volna"
+   ],
+   "codes": [
+    "BLA"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "spaceport-kii",
+   "name": "Spaceport Kii",
+   "country": "Japan",
+   "kind": "ground",
+   "lat_deg": 33.5443,
+   "lon_deg": 135.8895,
+   "error_deg": 0.0001,
+   "launches": 3,
+   "first": "2024 Mar 13",
+   "last": "2026 Mar 5",
+   "last_year": 2026,
+   "rockets": [
+    "Kairos"
+   ],
+   "codes": [
+    "KII"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "east-china-sea-launch-zone",
+   "name": "East China Sea launch zone",
+   "country": "China",
+   "kind": "sea",
+   "lat_deg": 31.2,
+   "lon_deg": 123.7,
+   "error_deg": 0.2,
+   "launches": 2,
+   "first": "2026 Jul 22",
+   "last": "2026 Sep 15",
+   "last_year": 2026,
+   "rockets": [
+    "Yinli-1"
+   ],
+   "codes": [
+    "ECS"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "tonghae",
+   "name": "Tonghae",
+   "country": "North Korea",
+   "kind": "ground",
+   "lat_deg": 40.85,
+   "lon_deg": 129.6666,
+   "error_deg": 0.002,
+   "launches": 2,
+   "first": "1998 Aug 31",
+   "last": "2009 Apr 5",
+   "last_year": 2009,
+   "rockets": [
+    "Paektusan 1",
+    "Unha-2"
+   ],
+   "codes": [
+    "TONGH"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "and-ya",
+   "name": "Andøya",
+   "country": "Norway",
+   "kind": "ground",
+   "lat_deg": 69.2943,
+   "lon_deg": 16.0207,
+   "error_deg": 0.002,
+   "launches": 2,
+   "first": "2025 Mar 30",
+   "last": "2026 Sep 5",
+   "last_year": 2026,
+   "rockets": [
+    "Spectrum"
+   ],
+   "codes": [
+    "AND"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "kauai-hawaii",
+   "name": "Kauai, Hawaii",
+   "country": "United States",
+   "kind": "ground",
+   "lat_deg": 22.058,
+   "lon_deg": -159.777,
+   "error_deg": 0.004,
+   "launches": 1,
+   "first": "2015 Nov 4",
+   "last": "2015 Nov 4",
+   "last_year": 2015,
+   "rockets": [
+    "Super Strypi"
+   ],
+   "codes": [
+    "KAU"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "jeju-barge-site",
+   "name": "Jeju barge site",
+   "country": "South Korea",
+   "kind": "sea",
+   "lat_deg": 33.2,
+   "lon_deg": 126.4,
+   "error_deg": 0.1,
+   "launches": 1,
+   "first": "2023 Dec 4",
+   "last": "2023 Dec 4",
+   "last_year": 2023,
+   "rockets": [
+    "ADD TV2"
+   ],
+   "codes": [
+    "JEJU"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "bowen",
+   "name": "Bowen",
+   "country": "Australia",
+   "kind": "ground",
+   "lat_deg": -19.9582,
+   "lon_deg": 148.1136,
+   "error_deg": 0.0001,
+   "launches": 1,
+   "first": "2025 Jul 29",
+   "last": "2025 Jul 29",
+   "last_year": 2025,
+   "rockets": [
+    "Eris Block 1"
+   ],
+   "codes": [
+    "BOWEN"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "gando-gran-canaria",
+   "name": "Gando, Gran Canaria",
+   "country": "Spain",
+   "kind": "air",
+   "lat_deg": 27.92,
+   "lon_deg": -15.32,
+   "error_deg": 0.02,
+   "launches": 1,
+   "first": "1997 Apr 21",
+   "last": "1997 Apr 21",
+   "last_year": 1997,
+   "rockets": [
+    "Pegasus XL"
+   ],
+   "codes": [
+    "GANC"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "spaceport-cornwall-newquay",
+   "name": "Spaceport Cornwall, Newquay",
+   "country": "United Kingdom",
+   "kind": "air",
+   "lat_deg": 50.4408,
+   "lon_deg": -5.0076,
+   "error_deg": 0.01,
+   "launches": 1,
+   "first": "2023 Jan 9",
+   "last": "2023 Jan 9",
+   "last_year": 2023,
+   "rockets": [
+    "LauncherOne"
+   ],
+   "codes": [
+    "NEWQ"
+   ],
+   "note": null,
+   "url": "https://planet4589.org/space/gcat/data/tables/sites.html"
+  },
+  {
+   "id": "johnson-space-center",
+   "name": "Johnson Space Center",
+   "country": "United States",
+   "kind": "centre",
+   "lat_deg": 29.5583,
+   "lon_deg": -95.0889,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "Mission control and astronaut training for NASA’s crewed flights. Nothing is launched from here.",
+   "url": "https://en.wikipedia.org/wiki/Johnson_Space_Center"
+  },
+  {
+   "id": "marshall-space-flight-center",
+   "name": "Marshall Space Flight Center",
+   "country": "United States",
+   "kind": "centre",
+   "lat_deg": 34.6508,
+   "lon_deg": -86.6728,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "NASA’s centre for rocket engines and launch vehicles.",
+   "url": "https://en.wikipedia.org/wiki/Marshall_Space_Flight_Center"
+  },
+  {
+   "id": "goddard-space-flight-center",
+   "name": "Goddard Space Flight Center",
+   "country": "United States",
+   "kind": "centre",
+   "lat_deg": 38.9922,
+   "lon_deg": -76.8525,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "NASA centre that builds and runs science satellites.",
+   "url": "https://en.wikipedia.org/wiki/Goddard_Space_Flight_Center"
+  },
+  {
+   "id": "jet-propulsion-laboratory",
+   "name": "Jet Propulsion Laboratory",
+   "country": "United States",
+   "kind": "centre",
+   "lat_deg": 34.2,
+   "lon_deg": -118.1717,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "Builds and runs NASA’s robotic missions to other planets.",
+   "url": "https://en.wikipedia.org/wiki/Jet_Propulsion_Laboratory"
+  },
+  {
+   "id": "esa-mission-control-darmstadt",
+   "name": "ESA mission control, Darmstadt",
+   "country": "Germany",
+   "kind": "centre",
+   "lat_deg": 49.8711,
+   "lon_deg": 8.6228,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "The European Space Agency’s main mission control centre.",
+   "url": "https://en.wikipedia.org/wiki/European_Space_Operations_Centre"
+  },
+  {
+   "id": "estec-noordwijk",
+   "name": "ESTEC, Noordwijk",
+   "country": "Netherlands",
+   "kind": "centre",
+   "lat_deg": 52.2172,
+   "lon_deg": 4.4214,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "The European Space Agency’s main development and test centre.",
+   "url": "https://en.wikipedia.org/wiki/European_Space_Research_and_Technology_Centre"
+  },
+  {
+   "id": "gagarin-cosmonaut-training-center",
+   "name": "Gagarin Cosmonaut Training Center",
+   "country": "Russia",
+   "kind": "centre",
+   "lat_deg": 55.8745,
+   "lon_deg": 38.115,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "Where cosmonauts train.",
+   "url": "https://en.wikipedia.org/wiki/Yuri_Gagarin_Cosmonaut_Training_Center"
+  },
+  {
+   "id": "beijing-aerospace-flight-control-center",
+   "name": "Beijing Aerospace Flight Control Center",
+   "country": "China",
+   "kind": "centre",
+   "lat_deg": 40.072,
+   "lon_deg": 116.2571,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "Mission control for China’s crewed flights.",
+   "url": "https://en.wikipedia.org/wiki/Beijing_Aerospace_Flight_Control_Center"
+  },
+  {
+   "id": "tsukuba-space-center",
+   "name": "Tsukuba Space Center",
+   "country": "Japan",
+   "kind": "centre",
+   "lat_deg": 36.0658,
+   "lon_deg": 140.1298,
+   "error_deg": 0.01,
+   "launches": 0,
+   "first": null,
+   "last": null,
+   "last_year": null,
+   "rockets": [],
+   "codes": [],
+   "note": "Operations centre of Japan’s space agency.",
+   "url": "https://en.wikipedia.org/wiki/Tsukuba_Space_Center"
+  }
+ ]
+}

@@ -1,0 +1,1100 @@
+{
+ "id": "columbia",
+ "name": "Columbia, STS-107",
+ "date": "1 February 2003",
+ "summary": "The last part of re-entry from the Pacific to Texas, with debris-shedding events catalogued from ground video and the published recoveries and footprint.",
+ "time_style": "UTC",
+ "epoch_utc": "2003-02-01T13:44:09Z",
+ "start_s": 488,
+ "end_s": 1000,
+ "default_speed": 10,
+ "vehicle_label": "Space Shuttle",
+ "model_note": "The model is a generic Shuttle orbiter from NASA’s 3D library, pointed along the path. Its attitude is illustrative; the real Orbiter flew nose-high.",
+ "videos": [
+  {
+   "title": "Mission control beside the telemetry",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/2/21/NASA_STS-107_Mission_Control_%26_Telemetry_03_14_2003_Revision_5.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:NASA_STS-107_Mission_Control_%26_Telemetry_03_14_2003_Revision_5.webm",
+   "credit": "NASA, public domain.",
+   "length_s": 616.9,
+   "zero_s": -436.2,
+   "note": "Timing taken from the clock in the film, good to about a second. An edit made after the investigation: the sensor display and animation were not seen live in the control room."
+  },
+  {
+   "title": "Debris filmed from a helicopter, Fort Hood",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/ee/Shuttle_Columbia_Disaster_gun_camera_footage.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuttle_Columbia_Disaster_gun_camera_footage.webm",
+   "credit": "Filmed from an AH-64D helicopter. Marked public domain on Wikimedia Commons.",
+   "length_s": 72.1,
+   "zero_s": -970.0,
+   "note": "Timing taken from the clock in the camera picture. That clock has not been checked against another source. The replay ends at 14:00:49 UTC; turn off the link to see the rest."
+  },
+  {
+   "title": "Flight director’s voice loop",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/e/e2/Shuttle_Columbia_Disaster_-_Flight_Director_Communications_Loop.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Shuttle_Columbia_Disaster_-_Flight_Director_Communications_Loop.webm",
+   "credit": "NASA, public domain.",
+   "length_s": 1190.3,
+   "zero_s": null,
+   "note": "No clock is visible and its timing has not been confirmed, so the film is not tied to the replay."
+  }
+ ],
+ "paths": [
+  {
+   "id": "vehicle",
+   "label": "Orbiter GPS track",
+   "role": "vehicle",
+   "points": [
+    {
+     "t_s": 488.0,
+     "lat_deg": 39.0,
+     "lon_deg": -129.2,
+     "alt_m": 72177,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 557.0,
+     "lat_deg": 38.7,
+     "lon_deg": -123.5,
+     "alt_m": 70592,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 616.0,
+     "lat_deg": 38.3,
+     "lon_deg": -119.0,
+     "alt_m": 69312,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 683.0,
+     "lat_deg": 37.4,
+     "lon_deg": -114.1,
+     "alt_m": 68092,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 706.0,
+     "lat_deg": 37.0,
+     "lon_deg": -112.4,
+     "alt_m": 67696,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 756.0,
+     "lat_deg": 36.1,
+     "lon_deg": -109.0,
+     "alt_m": 66751,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 851.0,
+     "lat_deg": 34.2,
+     "lon_deg": -103.1,
+     "alt_m": 63947,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 923.0,
+     "lat_deg": 32.9,
+     "lon_deg": -99.0,
+     "alt_m": 61173,
+     "alt_basis": "published"
+    }
+   ],
+   "note": "Straight great-circle segments between the eight published GPS positions.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=278",
+    "page": "pp. 278–284"
+   }
+  }
+ ],
+ "end_of_path_note": "Loss of signal. No position is published in these sources after 13:59:32 UTC, so the Orbiter is held at its last GPS point until the main body break-up.",
+ "vehicle_hidden_after_s": 974.0,
+ "records": [
+  {
+   "id": "o-gps-1",
+   "type": "path_point",
+   "title": "Off the California coast",
+   "t_s": 488.0,
+   "time_text": "13:52:17 UTC",
+   "lat_deg": 39.0,
+   "lon_deg": -129.2,
+   "alt_m": 72177,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 236,800 ft, Mach 23.6.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=278",
+    "page": "p. 278 and 280"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-2",
+   "type": "path_point",
+   "title": "California coast",
+   "t_s": 557.0,
+   "time_text": "13:53:26 UTC",
+   "lat_deg": 38.7,
+   "lon_deg": -123.5,
+   "alt_m": 70592,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 231,600 ft, Mach 23.0.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=278",
+    "page": "p. 278 and 281"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-3",
+   "type": "path_point",
+   "title": "California–Nevada border",
+   "t_s": 616.0,
+   "time_text": "13:54:25 UTC",
+   "lat_deg": 38.3,
+   "lon_deg": -119.0,
+   "alt_m": 69312,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 227,400 ft, Mach 22.5.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=282",
+    "page": "p. 282"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-4",
+   "type": "path_point",
+   "title": "Nevada–Utah border",
+   "t_s": 683.0,
+   "time_text": "13:55:32 UTC",
+   "lat_deg": 37.4,
+   "lon_deg": -114.1,
+   "alt_m": 68092,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 223,400 ft, Mach 21.8.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=282",
+    "page": "p. 282"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-5",
+   "type": "path_point",
+   "title": "Utah–Arizona border",
+   "t_s": 706.0,
+   "time_text": "13:55:55 UTC",
+   "lat_deg": 37.0,
+   "lon_deg": -112.4,
+   "alt_m": 67696,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 222,100 ft, Mach 21.5.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=282",
+    "page": "p. 282"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-6",
+   "type": "path_point",
+   "title": "Arizona–New Mexico border",
+   "t_s": 756.0,
+   "time_text": "13:56:45 UTC",
+   "lat_deg": 36.1,
+   "lon_deg": -109.0,
+   "alt_m": 66751,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 219,000 ft, Mach 20.9.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=283",
+    "page": "p. 283"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-7",
+   "type": "path_point",
+   "title": "New Mexico–Texas border",
+   "t_s": 851.0,
+   "time_text": "13:58:20 UTC",
+   "lat_deg": 34.2,
+   "lon_deg": -103.1,
+   "alt_m": 63947,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 209,800 ft, Mach 19.5.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=283",
+    "page": "p. 283"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-gps-8",
+   "type": "path_point",
+   "title": "Near Dallas, loss of signal",
+   "t_s": 923.0,
+   "time_text": "13:59:32 UTC",
+   "lat_deg": 32.9,
+   "lon_deg": -99.0,
+   "alt_m": 61173,
+   "position_basis": "published",
+   "accuracy": "Coordinates published to 0.1° (about 10 km)",
+   "note": "Point from the GPS trajectory data in the integrated entry timeline: 200,700 ft, Mach 18.1.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. II",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv2.pdf#page=279",
+    "page": "p. 279 and 284"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "o-d1",
+   "type": "event",
+   "title": "Debris 1",
+   "t_s": 577.0,
+   "time_text": "13:53:46 UTC, ±1 s",
+   "lat_deg": 38.584,
+   "lon_deg": -121.969,
+   "alt_m": 70158,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d2",
+   "type": "event",
+   "title": "Debris 2",
+   "t_s": 579.0,
+   "time_text": "13:53:48 UTC, ±2 s",
+   "lat_deg": 38.571,
+   "lon_deg": -121.816,
+   "alt_m": 70115,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d3",
+   "type": "event",
+   "title": "Debris 3",
+   "t_s": 587.0,
+   "time_text": "13:53:56 UTC, ±2 s",
+   "lat_deg": 38.518,
+   "lon_deg": -121.206,
+   "alt_m": 69941,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d4",
+   "type": "event",
+   "title": "Debris 4",
+   "t_s": 593.0,
+   "time_text": "13:54:02 UTC, ±2 s",
+   "lat_deg": 38.476,
+   "lon_deg": -120.748,
+   "alt_m": 69811,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d5",
+   "type": "event",
+   "title": "Debris 5",
+   "t_s": 600.0,
+   "time_text": "13:54:09 UTC, ±2 s",
+   "lat_deg": 38.426,
+   "lon_deg": -120.215,
+   "alt_m": 69659,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-flash1",
+   "type": "event",
+   "title": "Flash 1",
+   "t_s": 624.6,
+   "time_text": "13:54:33.6 UTC, ±0.3 s",
+   "lat_deg": 38.196,
+   "lon_deg": -118.365,
+   "alt_m": 69155,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "A sudden brightening of the Orbiter in ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d6",
+   "type": "event",
+   "title": "Debris 6",
+   "t_s": 627.0,
+   "time_text": "13:54:36 UTC, ±1 s",
+   "lat_deg": 38.166,
+   "lon_deg": -118.188,
+   "alt_m": 69112,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d7",
+   "type": "event",
+   "title": "Debris 7",
+   "t_s": 656.0,
+   "time_text": "13:55:05 UTC, ±1 s",
+   "lat_deg": 37.787,
+   "lon_deg": -116.06,
+   "alt_m": 68584,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d7a",
+   "type": "event",
+   "title": "Debris 7A",
+   "t_s": 669.0,
+   "time_text": "13:55:18 UTC, ±1 s",
+   "lat_deg": 37.605,
+   "lon_deg": -115.114,
+   "alt_m": 68347,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Debris-shedding event catalogued from ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-showera",
+   "type": "event",
+   "title": "Debris shower A",
+   "t_s": 676.0,
+   "time_text": "13:55:23 to 13:55:27 UTC, ±1 s",
+   "lat_deg": 37.504,
+   "lon_deg": -114.606,
+   "alt_m": 68219,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "A group of debris seen over about four seconds. Debris 8, 9 and 10 are catalogued inside it at 13:55:23, 13:55:26 and 13:55:27.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=186",
+    "page": "p. 186–187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d11",
+   "type": "event",
+   "title": "Debris 11",
+   "t_s": 688.0,
+   "time_text": "13:55:37 UTC, ±2 s",
+   "lat_deg": 37.315,
+   "lon_deg": -113.729,
+   "alt_m": 68006,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Appears at the head of a secondary plasma trail well aft of the Orbiter, with a second piece in the same trail.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d11a",
+   "type": "event",
+   "title": "Debris 11A",
+   "t_s": 690.0,
+   "time_text": "13:55:39 UTC, ±1 s",
+   "lat_deg": 37.281,
+   "lon_deg": -113.581,
+   "alt_m": 67971,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen just aft of the Orbiter in ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d11b",
+   "type": "event",
+   "title": "Debris 11B",
+   "t_s": 691.0,
+   "time_text": "13:55:40 UTC, ±2 s",
+   "lat_deg": 37.264,
+   "lon_deg": -113.507,
+   "alt_m": 67954,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen at the head of a parallel plasma trail.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d11c",
+   "type": "event",
+   "title": "Debris 11C",
+   "t_s": 695.0,
+   "time_text": "13:55:44 UTC, ±2 s",
+   "lat_deg": 37.194,
+   "lon_deg": -113.211,
+   "alt_m": 67885,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen at the head of a parallel plasma trail, well aft of the Orbiter.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d12",
+   "type": "event",
+   "title": "Debris 12",
+   "t_s": 696.0,
+   "time_text": "13:55:45 UTC, ±1 s",
+   "lat_deg": 37.177,
+   "lon_deg": -113.137,
+   "alt_m": 67868,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen aft of the Orbiter, followed by secondary plasma trails.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d13",
+   "type": "event",
+   "title": "Debris 13",
+   "t_s": 707.0,
+   "time_text": "13:55:56 UTC, ±2 s",
+   "lat_deg": 36.983,
+   "lon_deg": -112.331,
+   "alt_m": 67677,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen well aft of the Orbiter, with a momentary brightening of the plasma trail.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d14",
+   "type": "event",
+   "title": "Debris 14",
+   "t_s": 709.0,
+   "time_text": "13:55:58 UTC, ±1 s",
+   "lat_deg": 36.949,
+   "lon_deg": -112.194,
+   "alt_m": 67639,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Very bright debris just aft of the Orbiter.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d15",
+   "type": "event",
+   "title": "Debris 15",
+   "t_s": 721.0,
+   "time_text": "13:56:10 UTC, ±2 s",
+   "lat_deg": 36.74,
+   "lon_deg": -111.372,
+   "alt_m": 67412,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Seen just aft of the Orbiter in ground video.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-d16",
+   "type": "event",
+   "title": "Debris 16",
+   "t_s": 795.0,
+   "time_text": "13:57:24 UTC, ±5 s",
+   "lat_deg": 35.355,
+   "lon_deg": -106.545,
+   "alt_m": 65600,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Very faint debris just aft of the Orbiter.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-fl1",
+   "type": "event",
+   "title": "Flare 1",
+   "t_s": 825.5,
+   "time_text": "13:57:54.5 UTC, ±1 s",
+   "lat_deg": 34.738,
+   "lon_deg": -104.657,
+   "alt_m": 64700,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Asymmetrical brightening of the Orbiter shape.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-fl2",
+   "type": "event",
+   "title": "Flare 2",
+   "t_s": 831.5,
+   "time_text": "13:58:00.5 UTC, ±1 s",
+   "lat_deg": 34.613,
+   "lon_deg": -104.289,
+   "alt_m": 64523,
+   "position_basis": "interpolated",
+   "accuracy": "Orbiter position interpolated along the GPS track at the observed time; the source gives a time only.",
+   "note": "Asymmetrical brightening of the Orbiter shape.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=187",
+    "page": "p. 187"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-da",
+   "type": "event",
+   "title": "Debris A",
+   "t_s": 955.0,
+   "time_text": "14:00:04 UTC, ±2 s",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "Large debris seen falling rapidly away from the Orbiter. No position is published for this event, so it is on the timeline only.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=188",
+    "page": "p. 188"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-db",
+   "type": "event",
+   "title": "Debris B",
+   "t_s": 970.0,
+   "time_text": "14:00:19 UTC, ±2 s",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "Debris first seen well aft of the Orbiter. No position is published for this event, so it is on the timeline only.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=188",
+    "page": "p. 188"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-dc",
+   "type": "event",
+   "title": "Debris C",
+   "t_s": 971.0,
+   "time_text": "14:00:20 UTC, ±2 s",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "Debris first seen aft of the Orbiter. No position is published for this event, so it is on the timeline only.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=188",
+    "page": "p. 188"
+   },
+   "phase": "flight",
+   "cls": "debris"
+  },
+  {
+   "id": "o-main",
+   "type": "event",
+   "title": "Main body break-up",
+   "t_s": 974.0,
+   "time_text": "14:00:23 UTC, ±2 s",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "Onset of the main body break-up in ground video. The later crew survival report places the catastrophic event at 14:00:18. No position is published for this event, so it is on the timeline only.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=188",
+    "page": "p. 188"
+   },
+   "phase": "flight",
+   "cls": "breakup"
+  },
+  {
+   "id": "o-ei",
+   "type": "event",
+   "title": "Entry interface",
+   "t_s": null,
+   "time_text": "13:44:09 UTC",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "Columbia reaches 400,000 ft over the Pacific, the conventional start of entry. No coordinates are used here for this time.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. I",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv1.pdf#page=38",
+    "page": "p. 38"
+   },
+   "phase": "before",
+   "cls": "mission"
+  },
+  {
+   "id": "o-rec-tile",
+   "type": "recovery",
+   "title": "Littlefield tile, object 14768",
+   "t_s": null,
+   "time_text": "Found after the accident; find date not given on this page",
+   "lat_deg": 33.97083,
+   "lon_deg": -102.3158,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Coordinates as published, to 0.0001° or better",
+   "note": "A 16 g tile fragment, 3.2 × 2.8 × 0.561 in. The report calls it the only confirmed debris from before the main break-up and estimates it was shed between 13:57:49 and 13:58:20 UTC.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=286",
+    "page": "p. 286"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "o-rec-ssme",
+   "type": "recovery",
+   "title": "Three main engine powerheads",
+   "t_s": null,
+   "time_text": "Found after the accident; find date not given on this page",
+   "lat_deg": 31.06,
+   "lon_deg": -93.19,
+   "alt_m": 0,
+   "position_basis": "digitised",
+   "accuracy": "Read from a printed figure, about ±0.03° (3 km)",
+   "note": "Found within about 3 nautical miles of each other. One marker stands for the plotted group.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=258",
+    "page": "p. 258, Figure 4-37"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "o-rec-oex",
+   "type": "recovery",
+   "title": "Orbiter experiments (OEX) recorder",
+   "t_s": null,
+   "time_text": "Found after the accident",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "The data recorder was found near Hemphill, Texas, in near-perfect condition. The report gives no coordinates, so it is not on the map.",
+   "source": {
+    "title": "Columbia Crew Survival Investigation Report (NASA SP-2008-565)",
+    "url": "https://www.nasa.gov/wp-content/uploads/2015/01/298870main_SP-2008-565.pdf#page=155",
+    "page": "p. 2-35"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "o-est-cm",
+   "type": "impact_estimate",
+   "title": "Early predicted impact point for the crew module",
+   "t_s": null,
+   "time_text": "Computed 1 February 2003",
+   "lat_deg": 31.02,
+   "lon_deg": -93.58,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Published to 0.01° (about 1 km); actual uncertainty not stated here",
+   "note": "A first-day ballistic prediction that assumed the module stayed intact. It is a calculation, not a location where anything was found.",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=251",
+    "page": "p. 251"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "o-area",
+   "type": "search_area",
+   "title": "Primary debris footprint",
+   "t_s": null,
+   "time_text": "Ground search February to April 2003",
+   "lat_deg": 31.68,
+   "lon_deg": -94.65,
+   "alt_m": 0,
+   "position_basis": "digitised",
+   "accuracy": "Outline read from a printed figure, about ±0.05° (5 km). The report states 99% of trajectories at 95% confidence.",
+   "note": "Computed zone for debris released at main break-up, about 232 by 30 nautical miles. It is a calculated area, not a map of finds. More than 2,000 square miles of Texas were searched on the ground (Vol. I, pp. 44–45).",
+   "source": {
+    "title": "Columbia Accident Investigation Board report, Vol. III",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/columbia/reports/CAIBreportv3.pdf#page=257",
+    "page": "pp. 257–258, Figure 4-36"
+   },
+   "phase": "after",
+   "polygon": [
+    [
+     -96.724,
+     32.316
+    ],
+    [
+     -96.559,
+     32.353
+    ],
+    [
+     -96.393,
+     32.339
+    ],
+    [
+     -96.228,
+     32.303
+    ],
+    [
+     -96.062,
+     32.252
+    ],
+    [
+     -95.892,
+     32.211
+    ],
+    [
+     -95.727,
+     32.16
+    ],
+    [
+     -95.561,
+     32.137
+    ],
+    [
+     -95.396,
+     32.087
+    ],
+    [
+     -95.226,
+     32.023
+    ],
+    [
+     -95.06,
+     31.967
+    ],
+    [
+     -94.895,
+     31.917
+    ],
+    [
+     -94.729,
+     31.866
+    ],
+    [
+     -94.559,
+     31.802
+    ],
+    [
+     -94.394,
+     31.752
+    ],
+    [
+     -94.229,
+     31.687
+    ],
+    [
+     -94.063,
+     31.623
+    ],
+    [
+     -93.893,
+     31.559
+    ],
+    [
+     -93.728,
+     31.481
+    ],
+    [
+     -93.562,
+     31.416
+    ],
+    [
+     -93.397,
+     31.288
+    ],
+    [
+     -93.227,
+     31.173
+    ],
+    [
+     -93.061,
+     31.109
+    ],
+    [
+     -92.896,
+     31.058
+    ],
+    [
+     -92.73,
+     30.994
+    ],
+    [
+     -92.56,
+     30.916
+    ],
+    [
+     -92.56,
+     30.87
+    ],
+    [
+     -92.73,
+     30.82
+    ],
+    [
+     -92.896,
+     30.884
+    ],
+    [
+     -93.061,
+     30.948
+    ],
+    [
+     -93.227,
+     30.999
+    ],
+    [
+     -93.397,
+     31.049
+    ],
+    [
+     -93.562,
+     31.1
+    ],
+    [
+     -93.728,
+     31.086
+    ],
+    [
+     -93.893,
+     31.113
+    ],
+    [
+     -94.063,
+     31.15
+    ],
+    [
+     -94.229,
+     31.191
+    ],
+    [
+     -94.394,
+     31.242
+    ],
+    [
+     -94.559,
+     31.292
+    ],
+    [
+     -94.729,
+     31.357
+    ],
+    [
+     -94.895,
+     31.407
+    ],
+    [
+     -95.06,
+     31.462
+    ],
+    [
+     -95.226,
+     31.527
+    ],
+    [
+     -95.396,
+     31.577
+    ],
+    [
+     -95.561,
+     31.628
+    ],
+    [
+     -95.727,
+     31.692
+    ],
+    [
+     -95.892,
+     31.756
+    ],
+    [
+     -96.062,
+     31.834
+    ],
+    [
+     -96.228,
+     31.899
+    ],
+    [
+     -96.393,
+     31.986
+    ],
+    [
+     -96.559,
+     32.091
+    ],
+    [
+     -96.724,
+     32.206
+    ]
+   ]
+  }
+ ],
+ "coverage": "Records shown are the ones these reports publish with a usable time or position. They are a small part of the Columbia debris database, which covers more than 84,000 recovered pieces and is not reproduced here.",
+ "home": {
+  "lat_deg": 34.6,
+  "lon_deg": -110,
+  "range_m": 3600000
+ }
+}

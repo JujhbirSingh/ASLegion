@@ -1,0 +1,847 @@
+{
+ "id": "starship15",
+ "name": "Starship Flight 15",
+ "date": "13 and 14 November 2026",
+ "summary": "Booster 22 and Ship 42: launch from Starbase, about 14 orbits, the release of 26 Starlink satellites, and the ship’s return to the launch tower.",
+ "time_style": "T+",
+ "epoch_utc": "2026-11-13T22:47:36Z",
+ "start_s": 0,
+ "end_s": 81178,
+ "default_speed": 10,
+ "vehicle_label": "Starship",
+ "models": [
+  {
+   "until_s": 141,
+   "url": "/models/starship_stack.glb",
+   "length_m": 124.4,
+   "label": "Starship and Super Heavy"
+  },
+  {
+   "until_s": 81208.0,
+   "url": "/models/starship_ship.glb",
+   "length_m": 52.5,
+   "label": "Ship 42"
+  }
+ ],
+ "model_note": "“SpaceX Starship Block 3” by Clarence365 on Sketchfab, licensed CC BY 4.0, split into its two stages. It is a fan-made model, not an official one. The direction it points in is illustrative; the real ship re-entered belly first.",
+ "model_credit": {
+  "text": "Model by Clarence365, CC BY 4.0, split into stages and simplified",
+  "url": "https://sketchfab.com/3d-models/spacex-starship-block-3-6f6c6f88a3eb4b4d822fdca66733fbb2"
+ },
+ "paths": [
+  {
+   "id": "vehicle",
+   "label": "Launch and return",
+   "role": "vehicle",
+   "points": [
+    {
+     "t_s": 0.0,
+     "lat_deg": 25.9964,
+     "lon_deg": -97.1536,
+     "alt_m": 0,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 20.38,
+     "lat_deg": 25.9933,
+     "lon_deg": -97.1416,
+     "alt_m": 13156,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 40.75,
+     "lat_deg": 25.9812,
+     "lon_deg": -97.0944,
+     "alt_m": 24898,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 61.12,
+     "lat_deg": 25.9577,
+     "lon_deg": -97.0032,
+     "alt_m": 35325,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 81.5,
+     "lat_deg": 25.9213,
+     "lon_deg": -96.8623,
+     "alt_m": 44560,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 101.88,
+     "lat_deg": 25.8706,
+     "lon_deg": -96.6671,
+     "alt_m": 52742,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 122.25,
+     "lat_deg": 25.8044,
+     "lon_deg": -96.4141,
+     "alt_m": 60026,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 142.62,
+     "lat_deg": 25.7216,
+     "lon_deg": -96.1002,
+     "alt_m": 66573,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 163.0,
+     "lat_deg": 25.621,
+     "lon_deg": -95.7227,
+     "alt_m": 72545,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 183.38,
+     "lat_deg": 25.5013,
+     "lon_deg": -95.2793,
+     "alt_m": 78104,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 203.75,
+     "lat_deg": 25.3614,
+     "lon_deg": -94.7681,
+     "alt_m": 83401,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 224.12,
+     "lat_deg": 25.1999,
+     "lon_deg": -94.1873,
+     "alt_m": 88576,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 244.5,
+     "lat_deg": 25.0155,
+     "lon_deg": -93.5355,
+     "alt_m": 93749,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 264.88,
+     "lat_deg": 24.8065,
+     "lon_deg": -92.8114,
+     "alt_m": 99022,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 285.25,
+     "lat_deg": 24.5716,
+     "lon_deg": -92.014,
+     "alt_m": 104471,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 305.62,
+     "lat_deg": 24.309,
+     "lon_deg": -91.1424,
+     "alt_m": 110147,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 326.0,
+     "lat_deg": 24.0169,
+     "lon_deg": -90.196,
+     "alt_m": 116072,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 346.38,
+     "lat_deg": 23.6936,
+     "lon_deg": -89.1745,
+     "alt_m": 122243,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 366.75,
+     "lat_deg": 23.3371,
+     "lon_deg": -88.0774,
+     "alt_m": 128628,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 387.12,
+     "lat_deg": 22.9455,
+     "lon_deg": -86.9048,
+     "alt_m": 135168,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 407.5,
+     "lat_deg": 22.5166,
+     "lon_deg": -85.6567,
+     "alt_m": 141781,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 427.88,
+     "lat_deg": 22.0484,
+     "lon_deg": -84.3333,
+     "alt_m": 148365,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 448.25,
+     "lat_deg": 21.5386,
+     "lon_deg": -82.9352,
+     "alt_m": 154799,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 468.62,
+     "lat_deg": 20.9852,
+     "lon_deg": -81.4627,
+     "alt_m": 160947,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 489.0,
+     "lat_deg": 20.386,
+     "lon_deg": -79.9166,
+     "alt_m": 166665,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 79846.0,
+     "lat_deg": 19.9028,
+     "lon_deg": -161.843,
+     "alt_m": 120000,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 79889.4,
+     "lat_deg": 20.7598,
+     "lon_deg": -159.132,
+     "alt_m": 115219,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 79932.8,
+     "lat_deg": 21.5736,
+     "lon_deg": -156.3915,
+     "alt_m": 110472,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 79976.2,
+     "lat_deg": 22.3415,
+     "lon_deg": -153.623,
+     "alt_m": 105758,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80019.6,
+     "lat_deg": 23.0609,
+     "lon_deg": -150.829,
+     "alt_m": 101078,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80063.0,
+     "lat_deg": 23.729,
+     "lon_deg": -148.0131,
+     "alt_m": 96435,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80106.4,
+     "lat_deg": 24.3434,
+     "lon_deg": -145.1801,
+     "alt_m": 91829,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80149.8,
+     "lat_deg": 24.902,
+     "lon_deg": -142.3356,
+     "alt_m": 87261,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80193.2,
+     "lat_deg": 25.4028,
+     "lon_deg": -139.4864,
+     "alt_m": 82732,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80236.6,
+     "lat_deg": 25.8447,
+     "lon_deg": -136.6403,
+     "alt_m": 78244,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80280.0,
+     "lat_deg": 26.2267,
+     "lon_deg": -133.8059,
+     "alt_m": 73799,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80323.4,
+     "lat_deg": 26.5488,
+     "lon_deg": -130.9927,
+     "alt_m": 69399,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80366.8,
+     "lat_deg": 26.8114,
+     "lon_deg": -128.211,
+     "alt_m": 65044,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80410.2,
+     "lat_deg": 27.016,
+     "lon_deg": -125.4717,
+     "alt_m": 60738,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80453.6,
+     "lat_deg": 27.1646,
+     "lon_deg": -122.786,
+     "alt_m": 56481,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80497.0,
+     "lat_deg": 27.2601,
+     "lon_deg": -120.166,
+     "alt_m": 52278,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80540.4,
+     "lat_deg": 27.3059,
+     "lon_deg": -117.6235,
+     "alt_m": 48131,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80583.8,
+     "lat_deg": 27.3066,
+     "lon_deg": -115.1709,
+     "alt_m": 44042,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80627.2,
+     "lat_deg": 27.2671,
+     "lon_deg": -112.8206,
+     "alt_m": 40016,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80670.6,
+     "lat_deg": 27.193,
+     "lon_deg": -110.5849,
+     "alt_m": 36056,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80714.0,
+     "lat_deg": 27.0904,
+     "lon_deg": -108.4763,
+     "alt_m": 32168,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80757.4,
+     "lat_deg": 26.9661,
+     "lon_deg": -106.5071,
+     "alt_m": 28357,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80800.8,
+     "lat_deg": 26.8267,
+     "lon_deg": -104.6898,
+     "alt_m": 24630,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80844.2,
+     "lat_deg": 26.6795,
+     "lon_deg": -103.0368,
+     "alt_m": 20995,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80887.6,
+     "lat_deg": 26.5314,
+     "lon_deg": -101.5606,
+     "alt_m": 17463,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80931.0,
+     "lat_deg": 26.3896,
+     "lon_deg": -100.2739,
+     "alt_m": 14047,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 80974.4,
+     "lat_deg": 26.2609,
+     "lon_deg": -99.1898,
+     "alt_m": 10766,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 81017.8,
+     "lat_deg": 26.1518,
+     "lon_deg": -98.3215,
+     "alt_m": 7646,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 81061.2,
+     "lat_deg": 26.068,
+     "lon_deg": -97.6829,
+     "alt_m": 4731,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 81104.6,
+     "lat_deg": 26.0149,
+     "lon_deg": -97.2886,
+     "alt_m": 2105,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 81148.0,
+     "lat_deg": 25.9964,
+     "lon_deg": -97.1536,
+     "alt_m": 80,
+     "alt_basis": "published"
+    }
+   ],
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "note": "No positions are published for the climb or the return. Both are plain smooth curves between the launch site and the calculated orbit, timed to the published events. Their shape and heights are illustrative."
+  }
+ ],
+ "orbit": {
+  "segments": [
+   {
+    "t_s": 489.0,
+    "a_m": 6501503.298523638,
+    "e": 0.023784299,
+    "i_deg": 30.5,
+    "node_deg": 175.9,
+    "perigee_deg": 30.389010133,
+    "mean_deg": 103.954275398,
+    "mean_rate": 0.069069686,
+    "node_rate": -9.3028e-05,
+    "perigee_rate": 0.000146405,
+    "label": "First ellipse, before the insertion burn",
+    "apogee_m": 278000.0,
+    "perigee_m": -31267.402952723,
+    "until": 1590.0
+   },
+   {
+    "t_s": 1590.0,
+    "a_m": 6655136.999999998,
+    "e": 0.00015026,
+    "i_deg": 30.5,
+    "node_deg": 175.797576376,
+    "perigee_deg": 33.112375174,
+    "mean_deg": 177.437057074,
+    "mean_rate": 0.066688864,
+    "node_rate": -8.5629e-05,
+    "perigee_rate": 0.000134761,
+    "label": "Working orbit",
+    "apogee_m": 278000.0,
+    "perigee_m": 276000.0,
+    "until": 77767.0
+   },
+   {
+    "t_s": 77767.0,
+    "a_m": 6566819.474639985,
+    "e": 0.013577338,
+    "i_deg": 30.5,
+    "node_deg": 169.274627648,
+    "perigee_deg": 79.069156567,
+    "mean_deg": 181.944974359,
+    "mean_rate": 0.068040433,
+    "node_rate": -8.9761e-05,
+    "perigee_rate": 0.000141264,
+    "label": "After the deorbit burn",
+    "apogee_m": 277842.402320867,
+    "perigee_m": 99522.546959105,
+    "until": 79846.0
+   }
+  ],
+  "source": {
+   "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+   "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+   "page": "Flight timeline and infobox"
+  },
+  "note": "The size and tilt of the orbit and the burn times are published. The direction of the orbit’s plane is taken from the later tracking of the 26 Starlinks it released. Where the ship was along the orbit is calculated, assuming it stopped its engines about 1,800 km from the pad. That places the ship at entry west of Hawaii. Positions can be hundreds of kilometres out."
+ },
+ "end_of_path_note": "Caught by the launch tower. The path ends here.",
+ "records": [
+  {
+   "id": "s-lift",
+   "type": "path_point",
+   "title": "Lift-off from Starbase, Pad 2",
+   "t_s": 0,
+   "time_text": "T+00:00:00",
+   "lat_deg": 25.996,
+   "lon_deg": -97.154,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Site position from the catalogue, to 0.0001°",
+   "note": "22:47:36 UTC on 13 November 2026, with Booster 22 and Ship 42.",
+   "source": {
+    "title": "GCAT, J. McDowell, launch 2026-256 and site STB",
+    "url": "https://planet4589.org/space/gcat/",
+    "page": "Launch and site lists"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "s-maxq",
+   "type": "event",
+   "title": "Engines throttle down for the greatest air load",
+   "t_s": 58.0,
+   "time_text": "T+00:00:58",
+   "lat_deg": 25.961,
+   "lon_deg": -97.017,
+   "alt_m": 33728,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only, and the path here is illustrative.",
+   "note": "The moment of greatest stress on the vehicle.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-stage",
+   "type": "event",
+   "title": "Hot staging",
+   "t_s": 141.0,
+   "time_text": "T+00:02:21",
+   "lat_deg": 25.728,
+   "lon_deg": -96.125,
+   "alt_m": 66052,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only, and the path here is illustrative.",
+   "note": "The ship lights its engines while still attached, then the two stages part. Most booster engines had shut down two seconds earlier.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-back",
+   "type": "event",
+   "title": "Booster starts back to the launch site",
+   "t_s": 146.0,
+   "time_text": "T+00:02:26",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "32 of 33 engines relit. The burn ended at T+3:02. The booster’s path is not published, so it is not drawn.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-boost",
+   "type": "event",
+   "title": "Booster lands offshore and is destroyed",
+   "t_s": 395.0,
+   "time_text": "T+00:06:35",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "The catch was called off. The booster hovered just above the Gulf, shut down, and was destroyed by its flight termination system. Its position is not published.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "breakup"
+  },
+  {
+   "id": "s-seco",
+   "type": "event",
+   "title": "Ship engines off",
+   "t_s": 489.0,
+   "time_text": "T+00:08:09",
+   "lat_deg": 20.386,
+   "lon_deg": -79.917,
+   "alt_m": 166665,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "The ship is on an ellipse that would bring it back to the air on its own.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-insert",
+   "type": "event",
+   "title": "Burn into orbit",
+   "t_s": 1590.0,
+   "time_text": "T+00:26:30",
+   "lat_deg": -15.042,
+   "lon_deg": -18.851,
+   "alt_m": 279429,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "One engine for about 18 seconds, about 92 m/s. The orbit becomes 276 by 278 km, tilted 30.5°.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-deploy",
+   "type": "event",
+   "title": "Starlink release starts",
+   "t_s": 2101.0,
+   "time_text": "T+00:35:01",
+   "lat_deg": -27.461,
+   "lon_deg": 13.251,
+   "alt_m": 282371,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "26 Starlink V3 satellites leave the ship over the next 43 minutes.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-deployed",
+   "type": "event",
+   "title": "Starlink release ends",
+   "t_s": 4660.0,
+   "time_text": "T+01:17:40",
+   "lat_deg": 24.931,
+   "lon_deg": 172.739,
+   "alt_m": 279848,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "All 26 satellites are out.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-check1",
+   "type": "event",
+   "title": "Early Hawaii return check passed",
+   "t_s": 5266.0,
+   "time_text": "T+01:27:46",
+   "lat_deg": 30.463,
+   "lon_deg": -144.285,
+   "alt_m": 282003,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "The first chance to come down early is declined.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-check2",
+   "type": "event",
+   "title": "Mid Chile return check passed",
+   "t_s": 26135.0,
+   "time_text": "T+07:15:35",
+   "lat_deg": 23.273,
+   "lon_deg": 76.051,
+   "alt_m": 279347,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "The second chance to come down early is declined.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-check3",
+   "type": "event",
+   "title": "Final Hawaii return check passed",
+   "t_s": 74515.0,
+   "time_text": "T+20:41:55",
+   "lat_deg": 20.634,
+   "lon_deg": -137.307,
+   "alt_m": 278637,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "The ship is cleared to come home to the launch tower.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-deorbit",
+   "type": "event",
+   "title": "Deorbit burn",
+   "t_s": 77767.0,
+   "time_text": "T+21:36:07",
+   "lat_deg": -30.242,
+   "lon_deg": 68.937,
+   "alt_m": 283184,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "A 10 second burn lowers the orbit into the air.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-entry",
+   "type": "event",
+   "title": "Ship reaches the air",
+   "t_s": 79846.0,
+   "time_text": "T+22:10:46",
+   "lat_deg": 19.903,
+   "lon_deg": -161.843,
+   "alt_m": 120000,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published orbit and times. It can be hundreds of kilometres out.",
+   "note": "The source gives the time. The height is not given and is taken as 120 km here.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-trans",
+   "type": "event",
+   "title": "Ship slows to about the speed of sound",
+   "t_s": 80974.0,
+   "time_text": "T+22:29:34",
+   "lat_deg": 26.262,
+   "lon_deg": -99.2,
+   "alt_m": 10796,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only, and the path here is illustrative.",
+   "note": "It goes below the speed of sound at 22:30:13.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-flip",
+   "type": "event",
+   "title": "Landing burn and flip",
+   "t_s": 81136.0,
+   "time_text": "T+22:32:16",
+   "lat_deg": 26.002,
+   "lon_deg": -97.191,
+   "alt_m": 640,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only, and the path here is illustrative.",
+   "note": "The ship turns upright for the last 12 seconds.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "s-catch",
+   "type": "recovery",
+   "title": "Ship caught by the launch tower",
+   "t_s": 81148.0,
+   "time_text": "T+22:32:28",
+   "lat_deg": 25.996,
+   "lon_deg": -97.154,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Site position from the catalogue, to 0.0001°",
+   "note": "The first recovery of a Starship upper stage from orbit, back at Pad 2 after about 14 orbits.",
+   "source": {
+    "title": "Starship flight 15, Wikipedia, citing SpaceX and J. McDowell",
+    "url": "https://en.wikipedia.org/wiki/Starship_flight_15",
+    "page": "Flight timeline and infobox"
+   },
+   "phase": "flight"
+  }
+ ],
+ "coverage": "Records are the published flight timeline. The booster’s path and landing position are not published, so they are listed but not mapped.",
+ "practice": {
+  "mass_kg": null,
+  "note": "Nothing like this happened to Ship 42."
+ },
+ "home": {
+  "lat_deg": 15,
+  "lon_deg": -115,
+  "range_m": 19000000.0
+ }
+}

@@ -1,0 +1,443 @@
+{
+ "version": 2,
+ "name": "Six-part demo rocket",
+ "mode": "exploratory",
+ "vehicle": {
+  "name": "Demo rocket",
+  "components": [
+   {
+    "id": "core-aft", "stage": 1,
+    "name": "Aft core",
+    "type": "core",
+    "attach": "inline",
+    "count": 1,
+    "length_m": 44.6,
+    "diameter_m": 8.4,
+    "dry_mass_kg": 46000.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 46000.0,
+     "burn_duration_s": 44,
+     "thrust_curve": [
+      [
+       0,
+       2716000.0
+      ],
+      [
+       6.6,
+       2912000.0
+      ],
+      [
+       35.2,
+       2800000.0
+      ],
+      [
+       44,
+       2240000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 40
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "time",
+      "time_s": 95
+     },
+     "speed_mps": 5,
+     "direction_deg": 180
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      -6,
+      9,
+      5
+     ]
+    },
+    "appearance": "sls:2",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+   },
+   {
+    "id": "booster", "stage": 1,
+    "name": "Side booster",
+    "type": "booster",
+    "attach": "strapped",
+    "count": 2,
+    "length_m": 52.7,
+    "diameter_m": 3.7,
+    "dry_mass_kg": 39000.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 70000.0,
+     "burn_duration_s": 42,
+     "thrust_curve": [
+      [
+       0,
+       4656000.0
+      ],
+      [
+       6.3,
+       4992000.0
+      ],
+      [
+       33.6,
+       4800000.0
+      ],
+      [
+       42,
+       3840000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 0
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "time",
+      "time_s": 46
+     },
+     "speed_mps": 6,
+     "direction_deg": 120
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      -8,
+      0,
+      -14
+     ]
+    },
+    "appearance": "sls:1",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket.",
+    "nose": "cone",
+    "nose_length_m": 8,
+    "base_offset_m": 0,
+    "shape": "cylinder"
+   },
+   {
+    "id": "core-forward", "stage": 1,
+    "name": "Forward core",
+    "type": "core",
+    "attach": "inline",
+    "count": 1,
+    "length_m": 18.5,
+    "diameter_m": 8.4,
+    "dry_mass_kg": 22000.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 13000.0,
+     "burn_duration_s": 38,
+     "thrust_curve": [
+      [
+       0,
+       824500.0
+      ],
+      [
+       5.7,
+       884000.0
+      ],
+      [
+       30.4,
+       850000.0
+      ],
+      [
+       38,
+       680000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 97
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "time",
+      "time_s": 138
+     },
+     "speed_mps": 5,
+     "direction_deg": 180
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      -2,
+      -10,
+      3
+     ]
+    },
+    "appearance": "sls:3",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+   },
+   {
+    "id": "upper", "stage": 2,
+    "name": "Upper stage",
+    "type": "upper",
+    "attach": "inline",
+    "count": 1,
+    "length_m": 11.7,
+    "diameter_m": 8.4,
+    "dry_mass_kg": 10000.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 4500.0,
+     "burn_duration_s": 33,
+     "thrust_curve": [
+      [
+       0,
+       320100.0
+      ],
+      [
+       5.0,
+       343200.0
+      ],
+      [
+       26.4,
+       330000.0
+      ],
+      [
+       33,
+       264000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 140
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "time",
+      "time_s": 176
+     },
+     "speed_mps": 4,
+     "direction_deg": 180
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      3,
+      4,
+      -9
+     ]
+    },
+    "appearance": "sls:4",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+   },
+   {
+    "id": "service", "stage": 3,
+    "name": "Service module",
+    "type": "payload_bay",
+    "attach": "inline",
+    "count": 1,
+    "length_m": 6.3,
+    "diameter_m": 5.1,
+    "dry_mass_kg": 6500.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 1800.0,
+     "burn_duration_s": 30,
+     "thrust_curve": [
+      [
+       0,
+       135800.0
+      ],
+      [
+       4.5,
+       145600.0
+      ],
+      [
+       24.0,
+       140000.0
+      ],
+      [
+       30,
+       112000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 178
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "time",
+      "time_s": 212
+     },
+     "speed_mps": 3,
+     "direction_deg": 180
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      6,
+      -6,
+      -5
+     ]
+    },
+    "appearance": "sls:5",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+   },
+   {
+    "id": "crew", "stage": 3,
+    "name": "Crew capsule and abort tower",
+    "type": "capsule",
+    "attach": "inline",
+    "count": 1,
+    "length_m": 14.1,
+    "diameter_m": 5.0,
+    "dry_mass_kg": 6500.0,
+    "motor": {
+     "method": "thrust_curve",
+     "propellant": {
+      "name": "",
+      "state": "unknown",
+      "source": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+     },
+     "propellant_mass_kg": 500.0,
+     "burn_duration_s": 16,
+     "thrust_curve": [
+      [
+       0,
+       67900.0
+      ],
+      [
+       2.4,
+       72800.0
+      ],
+      [
+       12.8,
+       70000.0
+      ],
+      [
+       16,
+       56000.0
+      ]
+     ],
+     "reference": "vacuum",
+     "gimbal_deg": 6,
+     "ignition": {
+      "kind": "time",
+      "time_s": 216
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "never"
+     },
+     "speed_mps": null,
+     "direction_deg": 180
+    },
+    "breakup": {
+     "velocity_body_mps": [
+      14,
+      2,
+      6
+     ]
+    },
+    "appearance": "sls:6",
+    "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket.",
+    "shape": "frustum",
+    "top_diameter_m": 0.8
+   }
+  ]
+ },
+ "launch": {
+  "mode": "pad",
+  "latitude_deg": 28.6272,
+  "longitude_deg": -80.6208,
+  "time_utc": null,
+  "altitude_m": 0,
+  "azimuth_deg": 90,
+  "elevation_deg": 90
+ },
+ "steering": {
+  "mode": "program",
+  "program": [
+   [
+    0,
+    90
+   ],
+   [
+    8,
+    90
+   ],
+   [
+    14,
+    85
+   ],
+   [
+    40,
+    83
+   ],
+   [
+    60,
+    81
+   ],
+   [
+    90,
+    79
+   ],
+   [
+    120,
+    76
+   ],
+   [
+    150,
+    73
+   ],
+   [
+    180,
+    70
+   ],
+   [
+    232,
+    63
+   ]
+  ],
+  "bandwidth_rad_s": 1.0,
+  "damping": 0.9,
+  "thruster_moment_nm": 2000000.0
+ },
+ "weather": {
+  "source": "noaa_gfs",
+  "model": "best_match"
+ },
+ "notes": "Demo value chosen to exercise the simulator. It does not describe a flown rocket."
+}

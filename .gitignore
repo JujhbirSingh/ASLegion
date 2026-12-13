@@ -1,0 +1,7 @@
+node_modules/
+dist/
+__pycache__/
+.venv/
+backend/cache/
+assets-src/dl/
+frontend/public/c/

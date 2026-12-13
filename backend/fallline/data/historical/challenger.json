@@ -1,0 +1,1058 @@
+{
+ "id": "challenger",
+ "name": "Challenger, STS-51-L",
+ "date": "28 January 1986",
+ "summary": "Ascent from Pad 39B, the structural break-up 73 seconds after launch, the radar track of the right solid rocket booster, and published impact estimates, recoveries and search areas.",
+ "time_style": "T+",
+ "epoch_utc": "1986-01-28T16:38:00Z",
+ "start_s": 0,
+ "end_s": 2600,
+ "default_speed": 10,
+ "vehicle_label": "Space Shuttle",
+ "model_note": "The model is a generic Shuttle orbiter from NASA’s 3D library, pointed along the plotted path. Its attitude is illustrative.",
+ "videos": [
+  {
+   "title": "Launch and break-up, from the ground",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/4/4d/Space_Shuttle_Challenger_Launch_and_Breakup.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:Space_Shuttle_Challenger_Launch_and_Breakup.webm",
+   "credit": "NASA STI Program, public domain.",
+   "length_s": 170.0,
+   "zero_s": 12.0,
+   "note": "Timing matched by eye at lift-off and at the break-up, which both fit within about half a second. The film is cut together from several cameras."
+  },
+  {
+   "title": "Tracking camera E-207",
+   "url": "https://upload.wikimedia.org/wikipedia/commons/5/58/STS-51L_Challenger_Engineering_Camera_E-207.webm",
+   "page": "https://commons.wikimedia.org/wiki/File:STS-51L_Challenger_Engineering_Camera_E-207.webm",
+   "credit": "NASA, public domain.",
+   "length_s": 224.1,
+   "zero_s": null,
+   "note": "Shows the plume at the right booster. The camera ran at a different speed from real time and no clock is visible, so the film is not tied to the replay."
+  }
+ ],
+ "paths": [
+  {
+   "id": "vehicle",
+   "label": "Vehicle ground track and height",
+   "role": "vehicle",
+   "points": [
+    {
+     "t_s": 0,
+     "lat_deg": 28.6274,
+     "lon_deg": -80.6216,
+     "alt_m": 0,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 30,
+     "lat_deg": 28.627,
+     "lon_deg": -80.6111,
+     "alt_m": 2601.0,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 40,
+     "lat_deg": 28.628,
+     "lon_deg": -80.5972,
+     "alt_m": 4624.0,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 50,
+     "lat_deg": 28.6295,
+     "lon_deg": -80.5773,
+     "alt_m": 7224.0,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 60,
+     "lat_deg": 28.6314,
+     "lon_deg": -80.5518,
+     "alt_m": 10403.0,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 70,
+     "lat_deg": 28.6339,
+     "lon_deg": -80.5191,
+     "alt_m": 14160.0,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 73.2,
+     "lat_deg": 28.6344,
+     "lon_deg": -80.5064,
+     "alt_m": 15484.0,
+     "alt_basis": "published"
+    }
+   ],
+   "note": "Positions read from Figure 2 at its plotted time marks. Heights before T+73 s are not published on these pages and are a smooth interpolation from the pad to the radar height at break-up.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "p. O174, Figure 2"
+   }
+  },
+  {
+   "id": "srb",
+   "label": "Right solid rocket booster, radar track",
+   "role": "object",
+   "points": [
+    {
+     "t_s": 73.2,
+     "lat_deg": 28.6344,
+     "lon_deg": -80.5064,
+     "alt_m": 15484,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 80,
+     "lat_deg": 28.6393,
+     "lon_deg": -80.4831,
+     "alt_m": 18305,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 90,
+     "lat_deg": 28.642,
+     "lon_deg": -80.4427,
+     "alt_m": 22454,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 100,
+     "lat_deg": 28.6466,
+     "lon_deg": -80.4003,
+     "alt_m": 26603,
+     "alt_basis": "interpolated"
+    },
+    {
+     "t_s": 110.3,
+     "lat_deg": 28.6572,
+     "lon_deg": -80.349,
+     "alt_m": 30876,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 113,
+     "lat_deg": 28.6612,
+     "lon_deg": -80.3363,
+     "alt_m": 31699,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 120,
+     "lat_deg": 28.6759,
+     "lon_deg": -80.3035,
+     "alt_m": 33833,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 130,
+     "lat_deg": 28.6905,
+     "lon_deg": -80.262,
+     "alt_m": 36119,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 140,
+     "lat_deg": 28.7058,
+     "lon_deg": -80.2198,
+     "alt_m": 37186,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 146.3,
+     "lat_deg": 28.716,
+     "lon_deg": -80.1946,
+     "alt_m": 37308,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 150,
+     "lat_deg": 28.7218,
+     "lon_deg": -80.1783,
+     "alt_m": 37186,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 160,
+     "lat_deg": 28.7367,
+     "lon_deg": -80.1379,
+     "alt_m": 36576,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 170,
+     "lat_deg": 28.751,
+     "lon_deg": -80.0988,
+     "alt_m": 35357,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 180,
+     "lat_deg": 28.7653,
+     "lon_deg": -80.058,
+     "alt_m": 32156,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 190,
+     "lat_deg": 28.7789,
+     "lon_deg": -80.0193,
+     "alt_m": 28865,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 200,
+     "lat_deg": 28.7915,
+     "lon_deg": -79.9837,
+     "alt_m": 25085,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 210,
+     "lat_deg": 28.8034,
+     "lon_deg": -79.9526,
+     "alt_m": 20269,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 220,
+     "lat_deg": 28.8112,
+     "lon_deg": -79.9284,
+     "alt_m": 15850,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 230,
+     "lat_deg": 28.8163,
+     "lon_deg": -79.9104,
+     "alt_m": 12192,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 240,
+     "lat_deg": 28.8197,
+     "lon_deg": -79.8983,
+     "alt_m": 9144,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 250,
+     "lat_deg": 28.8207,
+     "lon_deg": -79.8897,
+     "alt_m": 6553,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 260,
+     "lat_deg": 28.8211,
+     "lon_deg": -79.8845,
+     "alt_m": 4267,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 270,
+     "lat_deg": 28.8211,
+     "lon_deg": -79.8793,
+     "alt_m": 2438,
+     "alt_basis": "digitised"
+    },
+    {
+     "t_s": 286,
+     "lat_deg": 28.819444,
+     "lon_deg": -79.874583,
+     "alt_m": 0,
+     "alt_basis": "published"
+    }
+   ],
+   "note": "Positions read from Figure 2, heights from Figure 3 (±2,000–3,000 ft) and Table 2.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "pp. O174–O175, Figures 2 and 3"
+   }
+  }
+ ],
+ "end_of_path_note": "Vehicle break-up. The plotted vehicle track ends here.",
+ "records": [
+  {
+   "id": "c-pad",
+   "type": "path_point",
+   "title": "Lift-off, Pad 39B",
+   "t_s": 0,
+   "time_text": "T+0 s, 16:38:00 UTC",
+   "lat_deg": 28.6274,
+   "lon_deg": -80.6216,
+   "alt_m": 0,
+   "position_basis": "digitised",
+   "accuracy": "Read from a printed figure, about ±0.001° (100 m).",
+   "note": "Start of the plotted ground track. Elapsed times in this replay are measured from 16:38:00 UTC, as in the report.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "p. O174, Figure 2"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "c-smoke",
+   "type": "event",
+   "title": "First smoke at the right booster",
+   "t_s": 0.678,
+   "time_text": "T+0.678 s",
+   "lat_deg": 28.62739,
+   "lon_deg": -80.62136,
+   "alt_m": 59,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "Photographs show a strong puff of grey smoke from near the aft field joint of the right solid rocket booster.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "c-flame",
+   "type": "event",
+   "title": "First flicker of flame",
+   "t_s": 58.788,
+   "time_text": "T+58.788 s",
+   "lat_deg": 28.63117,
+   "lon_deg": -80.55489,
+   "alt_m": 10018,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "A small flame appears on the right booster near the aft field joint.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "c-plume",
+   "type": "event",
+   "title": "Continuous plume",
+   "t_s": 59.262,
+   "time_text": "T+59.262 s",
+   "lat_deg": 28.63126,
+   "lon_deg": -80.55368,
+   "alt_m": 10168,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "The flame grows into a continuous, well-defined plume.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "c-leak",
+   "type": "event",
+   "title": "Hydrogen leak begins",
+   "t_s": 64.66,
+   "time_text": "T+64.66 s",
+   "lat_deg": 28.63256,
+   "lon_deg": -80.53656,
+   "alt_m": 12154,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "The shape and colour of the plume change abruptly, the first visual sign that the hydrogen tank is leaking.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "c-strut",
+   "type": "event",
+   "title": "Right booster pivots",
+   "t_s": 72.2,
+   "time_text": "T+72.2 s",
+   "lat_deg": 28.63424,
+   "lon_deg": -80.51037,
+   "alt_m": 15070,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "The lower strut linking the right booster to the external tank separates or pulls away.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "c-dome",
+   "type": "event",
+   "title": "Hydrogen tank aft dome fails",
+   "t_s": 73.124,
+   "time_text": "T+73.124 s",
+   "lat_deg": 28.63439,
+   "lon_deg": -80.5067,
+   "alt_m": 15453,
+   "position_basis": "interpolated",
+   "accuracy": "Position interpolated between plotted points at the event time; the source gives a time only.",
+   "note": "A circumferential white vapour pattern appears from the side of the tank bottom, the start of the structural failure of the hydrogen tank.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 1, Chapter 3",
+    "url": "https://www.nasa.gov/history/rogersrep/v1ch3.htm",
+    "page": "Chapter 3, The Accident"
+   },
+   "phase": "flight",
+   "cls": "breakup"
+  },
+  {
+   "id": "c-break",
+   "type": "event",
+   "title": "Structural break-up",
+   "t_s": 73.2,
+   "time_text": "T+73.2 s",
+   "lat_deg": 28.6344,
+   "lon_deg": -80.5064,
+   "alt_m": 15484,
+   "position_basis": "digitised",
+   "accuracy": "Read from a printed figure, about ±0.001° (100 m).",
+   "note": "The end of the plotted vehicle track. Radar 1.17 gives a height of 50,800 ft; Volume 1 describes the vehicle as at Mach 1.92 and 46,000 ft, so the two sources differ.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "p. O174, Figure 2; height from Encl. 2, Table 2, p. O158"
+   },
+   "phase": "flight",
+   "cls": "breakup"
+  },
+  {
+   "id": "c-destruct",
+   "type": "event",
+   "title": "Boosters destroyed by range safety",
+   "t_s": 110.3,
+   "time_text": "T+110.3 s",
+   "lat_deg": 28.6572,
+   "lon_deg": -80.349,
+   "alt_m": 30876,
+   "position_basis": "digitised",
+   "accuracy": "Read from a printed figure, about ±0.001° (100 m).",
+   "note": "The range safety officer sends the destruct signal to both free-flying boosters. The point shown is the right booster on the plotted radar track.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 2, p. O158"
+   },
+   "phase": "flight",
+   "cls": "breakup"
+  },
+  {
+   "id": "c-apogee",
+   "type": "path_point",
+   "title": "Right booster highest point",
+   "t_s": 146.3,
+   "time_text": "T+146.3 s",
+   "lat_deg": 28.716,
+   "lon_deg": -80.1946,
+   "alt_m": 37308,
+   "position_basis": "digitised",
+   "accuracy": "Read from a printed figure, about ±0.001° (100 m).",
+   "note": "Highest radar-tracked point of the right solid rocket booster, 122,400 ft.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 2, p. O158"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "c-radar-A",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate A",
+   "t_s": 286,
+   "time_text": "T+286 s",
+   "lat_deg": 28.819444,
+   "lon_deg": -79.874722,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 2.5 arc-seconds (about 77 m)",
+   "note": "Right (starboard) solid rocket booster. Impact position calculated from radar 1.17; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 77
+  },
+  {
+   "id": "c-radar-B",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate B",
+   "t_s": 319,
+   "time_text": "T+319 s",
+   "lat_deg": 28.639722,
+   "lon_deg": -80.282778,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 1 arc-seconds (about 31 m)",
+   "note": "Smoking object. The text of the same report also gives T+391 s for this item. Impact position calculated from radar 0.14; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 31
+  },
+  {
+   "id": "c-radar-C",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate C",
+   "t_s": 543,
+   "time_text": "T+543 s",
+   "lat_deg": 28.67,
+   "lon_deg": -80.124444,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 1 arc-seconds (about 31 m)",
+   "note": "Object not visible to cameras. Impact position calculated from radar 1.17; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 31
+  },
+  {
+   "id": "c-radar-D",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate D",
+   "t_s": 207,
+   "time_text": "T+207 s",
+   "lat_deg": 28.650278,
+   "lon_deg": -80.278889,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 1 arc-seconds (about 31 m)",
+   "note": "Object of about 5 m. Impact position calculated from radar 19.17; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 31
+  },
+  {
+   "id": "c-radar-F",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate F",
+   "t_s": 888,
+   "time_text": "T+888 s",
+   "lat_deg": 28.648333,
+   "lon_deg": -80.036389,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 2 arc-seconds (about 62 m)",
+   "note": "Object under a small parachute. Impact position calculated from radar 0.14; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 62
+  },
+  {
+   "id": "c-radar-G",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate G",
+   "t_s": 1487,
+   "time_text": "T+1487 s",
+   "lat_deg": 28.600278,
+   "lon_deg": -79.916667,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 1 arc-seconds (about 31 m)",
+   "note": "Object under a large parachute. Impact position calculated from radar 1.16; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 31
+  },
+  {
+   "id": "c-radar-H",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate H",
+   "t_s": 2583,
+   "time_text": "T+2583 s",
+   "lat_deg": 28.504444,
+   "lon_deg": -79.559722,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 50 arc-seconds (about 1545 m)",
+   "note": "No description is given in the table. Impact position calculated from radar 19.14; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 1545
+  },
+  {
+   "id": "c-radar-I",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate I",
+   "t_s": 730,
+   "time_text": "T+730 s",
+   "lat_deg": 28.716389,
+   "lon_deg": -79.985556,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 60 arc-seconds (about 1854 m)",
+   "note": "No description is given in the table. Impact position calculated from radar 3.13; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 1854
+  },
+  {
+   "id": "c-radar-K",
+   "type": "impact_estimate",
+   "title": "Radar impact estimate K",
+   "t_s": 212,
+   "time_text": "T+212 s",
+   "lat_deg": 28.649444,
+   "lon_deg": -80.275833,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Circular error probability 4 arc-seconds (about 124 m)",
+   "note": "No description is given in the table. Impact position calculated from radar 19.14; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 2 (radar analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe2.htm",
+    "page": "Table 1, p. O157"
+   },
+   "phase": "flight",
+   "circle_m": 124
+  },
+  {
+   "id": "c-est-RA",
+   "type": "impact_estimate",
+   "title": "Impact estimate RA",
+   "t_s": 402,
+   "time_text": "T+402 s",
+   "lat_deg": 28.728306,
+   "lon_deg": -80.074139,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.4 × 0.1 nautical miles (semi-axes), axis at 61°",
+   "note": "Impact point computed from radar tracking of an unidentified object; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 2593,
+    "semi_minor_m": 185,
+    "azimuth_deg": 61
+   }
+  },
+  {
+   "id": "c-est-RB",
+   "type": "impact_estimate",
+   "title": "Impact estimate RB",
+   "t_s": 511,
+   "time_text": "T+511 s",
+   "lat_deg": 28.6905,
+   "lon_deg": -80.123111,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 2.1 × 0.2 nautical miles (semi-axes), axis at 53°",
+   "note": "Impact point computed from radar tracking of an unidentified object; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 3889,
+    "semi_minor_m": 370,
+    "azimuth_deg": 53
+   }
+  },
+  {
+   "id": "c-est-RC",
+   "type": "impact_estimate",
+   "title": "Impact estimate RC",
+   "t_s": 464,
+   "time_text": "T+464 s",
+   "lat_deg": 28.705306,
+   "lon_deg": -80.109,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 3.3 × 0.3 nautical miles (semi-axes), axis at 59°",
+   "note": "Impact point computed from radar tracking of an unidentified object; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 6112,
+    "semi_minor_m": 556,
+    "azimuth_deg": 59
+   }
+  },
+  {
+   "id": "c-est-RD",
+   "type": "impact_estimate",
+   "title": "Impact estimate RD",
+   "t_s": 398,
+   "time_text": "T+398 s",
+   "lat_deg": 28.6025,
+   "lon_deg": -80.271722,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 7.9 × 6.0 nautical miles (semi-axes), axis at 62°",
+   "note": "Impact point computed from radar tracking of an unidentified object; an estimate, not a recovery.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 14631,
+    "semi_minor_m": 11112,
+    "azimuth_deg": 62
+   }
+  },
+  {
+   "id": "c-faa-2",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 2",
+   "t_s": 341,
+   "time_text": "T+341 s",
+   "lat_deg": 28.769167,
+   "lon_deg": -80.041389,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-faa-3",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 3",
+   "t_s": 363,
+   "time_text": "T+363 s",
+   "lat_deg": 28.760556,
+   "lon_deg": -79.949167,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-faa-4",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 4",
+   "t_s": 363,
+   "time_text": "T+363 s",
+   "lat_deg": 28.717222,
+   "lon_deg": -79.886111,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-faa-5",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 5",
+   "t_s": 363,
+   "time_text": "T+363 s",
+   "lat_deg": 28.873333,
+   "lon_deg": -79.940833,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-faa-6",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 6",
+   "t_s": 401,
+   "time_text": "T+401 s",
+   "lat_deg": 28.861667,
+   "lon_deg": -80.074167,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-faa-7",
+   "type": "impact_estimate",
+   "title": "Unconfirmed FAA radar estimate 7",
+   "t_s": 401,
+   "time_text": "T+401 s",
+   "lat_deg": 28.819444,
+   "lon_deg": -79.973611,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Uncertainty ellipse 1.0 × 0.4 nautical miles (semi-axes), axis at 120°",
+   "note": "Derived from air-traffic radar returns. The report marks these as unconfirmed.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 3 (trajectory and impact analysis)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe3.htm",
+    "page": "Table 1, p. O170"
+   },
+   "phase": "flight",
+   "ellipse": {
+    "semi_major_m": 1852,
+    "semi_minor_m": 741,
+    "azimuth_deg": 120
+   }
+  },
+  {
+   "id": "c-rec-0001",
+   "type": "recovery",
+   "title": "Right booster aft segment (Contact 0001)",
+   "t_s": null,
+   "time_text": "Retrieval requirements dated 6 March 1986",
+   "lat_deg": 28.819444,
+   "lon_deg": -79.875556,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Two surveys of the same contact are published. The submersible position is used here; the side-scan sonar position is 28°49'32\"N 79°52'40\"W, about 700 m away.",
+   "note": "Aft segment, dome and stiffener segment of the right solid rocket booster, identified on the sea floor by the submersible Johnson Sea Link II, dive 1245. It lies at the radar impact estimate A.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 5 (salvage)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe5.htm",
+    "page": "App. B, Addendum 1, p. O343"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "c-rec-cone",
+   "type": "recovery",
+   "title": "Conical object with stainless steel tip",
+   "t_s": null,
+   "time_text": "4 February 1986",
+   "lat_deg": 31.166667,
+   "lon_deg": -80.416667,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Given to the nearest arc-minute (about 2 km)",
+   "note": "5.5 ft across the base and 2.5 ft high, retrieved by USS Preserver.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 1 (search chronology)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe1.htm",
+    "page": "p. O153"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "c-rec-bear",
+   "type": "recovery",
+   "title": "Three pieces of light metal",
+   "t_s": null,
+   "time_text": "5 February 1986",
+   "lat_deg": 31.8,
+   "lon_deg": -79.416667,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Given to the nearest arc-minute (about 2 km)",
+   "note": "Found by the Coast Guard cutter Bear.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 1 (search chronology)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe1.htm",
+    "page": "p. O153"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "c-rec-tampa",
+   "type": "recovery",
+   "title": "Burned styrofoam and a piece of cloth",
+   "t_s": null,
+   "time_text": "5 February 1986",
+   "lat_deg": 33.45,
+   "lon_deg": -76.433333,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Given to the nearest arc-minute (about 2 km)",
+   "note": "Found by the Coast Guard cutter Tampa.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 1 (search chronology)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe1.htm",
+    "page": "p. O153"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "c-rec-131",
+   "type": "recovery",
+   "title": "Right booster aft centre segment (Contact 131)",
+   "t_s": null,
+   "time_text": "13 April 1986",
+   "lat_deg": null,
+   "lon_deg": null,
+   "alt_m": null,
+   "position_basis": "none",
+   "accuracy": null,
+   "note": "The segment holding part of the burned-through joint, recovered by the M/V Stena Workhorse from 560 ft of water. The report pages used here publish no coordinates, so it is not on the map.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 4",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe4.htm",
+    "page": "p. O220"
+   },
+   "phase": "after"
+  },
+  {
+   "id": "c-area-30nm",
+   "type": "search_area",
+   "title": "Coast Guard search circle, 30 nautical miles",
+   "t_s": null,
+   "time_text": "4 February 1986",
+   "lat_deg": 29.0,
+   "lon_deg": -80.175,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Centre given to 0.5 arc-minute",
+   "note": "Circle centred on 29°00'N 80°10.5'W, searched by the cutter Dallas. Nothing was found there.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 1 (search chronology)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe1.htm",
+    "page": "p. O153"
+   },
+   "phase": "after",
+   "circle_m": 55560,
+   "radius_note": "The report says “a 30 NM circle”; it is drawn with a 30-mile radius."
+  },
+  {
+   "id": "c-area-band",
+   "type": "search_area",
+   "title": "Booster ship search band",
+   "t_s": null,
+   "time_text": "6 February 1986",
+   "lat_deg": 28.633333,
+   "lon_deg": -80.278889,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Centre line 80°16'44\"W between 28°33'N and 28°43'N, half a mile wide",
+   "note": "An area half a mile wide and ten miles long searched by the ships Freedom Star and Liberty Star.",
+   "source": {
+    "title": "Rogers Commission report, Vol. 3, App. O, Encl. 1 (search chronology)",
+    "url": "https://www.nasa.gov/history/rogersrep/v3appoe1.htm",
+    "page": "p. O153"
+   },
+   "phase": "after",
+   "polygon": [
+    [
+     -80.283,
+     28.55
+    ],
+    [
+     -80.2748,
+     28.55
+    ],
+    [
+     -80.2748,
+     28.716667
+    ],
+    [
+     -80.283,
+     28.716667
+    ]
+   ]
+  }
+ ],
+ "coverage": "Records shown are the ones with usable times or coordinates in Appendix O and Volume 1, Chapter 3. The salvage operation logged many more contacts than are reproduced here. The 11 further unconfirmed FAA estimates in Table 4 are omitted.",
+ "home": {
+  "lat_deg": 28.72,
+  "lon_deg": -80.2,
+  "range_m": 160000
+ }
+}

@@ -1,0 +1,11 @@
+rocketpy==1.14.0
+scipy>=1.16
+numpy>=2.1
+pyproj>=3.7
+fastapi>=0.115
+uvicorn>=0.34
+requests>=2.32
+numba>=0.63
+herbie-data>=2026.1
+eccodes>=2.40
+contourpy>=1.3

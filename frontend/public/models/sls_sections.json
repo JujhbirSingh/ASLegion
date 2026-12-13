@@ -1,0 +1,53 @@
+{
+  "length_m": 94.872,
+  "sections": [
+    {
+      "stage": 1,
+      "label": "Booster pair",
+      "station_m": 26.422,
+      "length_m": 52.7,
+      "max_radius_m": 8.82,
+      "triangles": 20048
+    },
+    {
+      "stage": 2,
+      "label": "Aft core",
+      "station_m": 22.302,
+      "length_m": 44.604,
+      "max_radius_m": 5.019,
+      "triangles": 158428
+    },
+    {
+      "stage": 3,
+      "label": "Forward core",
+      "station_m": 53.753,
+      "length_m": 18.497,
+      "max_radius_m": 5.186,
+      "triangles": 5379
+    },
+    {
+      "stage": 4,
+      "label": "Upper stage",
+      "station_m": 68.758,
+      "length_m": 11.672,
+      "max_radius_m": 4.209,
+      "triangles": 9006
+    },
+    {
+      "stage": 5,
+      "label": "Service module",
+      "station_m": 77.606,
+      "length_m": 6.331,
+      "max_radius_m": 2.814,
+      "triangles": 10518
+    },
+    {
+      "stage": 6,
+      "label": "Crew capsule and abort tower",
+      "station_m": 87.822,
+      "length_m": 14.1,
+      "max_radius_m": 2.787,
+      "triangles": 16887
+    }
+  ]
+}

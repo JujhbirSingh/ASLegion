@@ -1,0 +1,186 @@
+{
+ "version": 2,
+ "name": "Two-stage rocket from the NASA check cases",
+ "mode": "exploratory",
+ "vehicle": {
+  "name": "Two-stage check rocket",
+  "components": [
+   {
+    "id": "first", "stage": 1,
+    "name": "First stage",
+    "type": "core",
+    "length_m": 25,
+    "diameter_m": 3,
+    "dry_mass_kg": 35000,
+    "cg_m": 12.5,
+    "inertia_kg_m2": [
+     39375.0,
+     1842604.1666666667,
+     1842604.1666666667,
+     0,
+     0,
+     0
+    ],
+    "motor": {
+     "method": "isp",
+     "isp_s": 360,
+     "propellant_mass_kg": 180000,
+     "mass_flow_kg_s": 4815.326561284662,
+     "propellant": {
+      "state": "solid",
+      "source": "NASA/TM-2015-218675 vol. II, section B.1.6 and the twostage DAVE-ML files"
+     },
+     "propellant_length_m": 24.975,
+     "ignition": {
+      "kind": "time",
+      "time_s": 0
+     }
+    },
+    "separation": {
+     "trigger": {
+      "kind": "after",
+      "event": "burnout",
+      "component": "first",
+      "delay_s": 1
+     },
+     "speed_mps": null
+    },
+    "notes": "NASA/TM-2015-218675 vol. II, section B.1.6 and the twostage DAVE-ML files"
+   },
+   {
+    "id": "second", "stage": 2,
+    "name": "Second stage",
+    "type": "upper",
+    "length_m": 10,
+    "diameter_m": 3,
+    "dry_mass_kg": 15000,
+    "cg_m": 5.0,
+    "inertia_kg_m2": [
+     16875.0,
+     133437.5,
+     133437.5,
+     0,
+     0,
+     0
+    ],
+    "motor": {
+     "method": "isp",
+     "isp_s": 390,
+     "propellant_mass_kg": 80000,
+     "mass_flow_kg_s": 1307.3284781768311,
+     "propellant": {
+      "state": "solid",
+      "source": "NASA/TM-2015-218675 vol. II, section B.1.6 and the twostage DAVE-ML files"
+     },
+     "propellant_length_m": 9.99,
+     "ignition": {
+      "kind": "after",
+      "event": "burnout",
+      "component": "first",
+      "delay_s": 96.79
+     }
+    },
+    "separation": {},
+    "notes": "NASA/TM-2015-218675 vol. II, section B.1.6 and the twostage DAVE-ML files"
+   },
+   {
+    "id": "payload", "stage": 2,
+    "name": "Payload",
+    "type": "payload",
+    "attach": "enclosing",
+    "base_offset_m": 10,
+    "length_m": 0.5,
+    "diameter_m": 1,
+    "dry_mass_kg": 4000,
+    "cg_m": 0,
+    "inertia_kg_m2": [
+     500,
+     500,
+     500,
+     0,
+     0,
+     0
+    ],
+    "notes": "The report gives 4,000 kg; its size here is only for drawing."
+   }
+  ],
+  "ascent_aero": {
+   "method": "polar",
+   "reference_area_m2": 7,
+   "reference_length_m": 3,
+   "moment_reference_m": 18.08,
+   "polar": [
+    [
+     0,
+     0,
+     0.21,
+     0,
+     0
+    ],
+    [
+     0,
+     2,
+     0.23,
+     0.24,
+     -0.06
+    ],
+    [
+     0,
+     4,
+     0.25,
+     0.49,
+     -0.12
+    ],
+    [
+     0,
+     6,
+     0.31,
+     0.73,
+     -0.18
+    ],
+    [
+     0,
+     8,
+     0.38,
+     1.0,
+     -0.24
+    ],
+    [
+     0,
+     10,
+     0.48,
+     1.6,
+     -0.3
+    ],
+    [
+     0,
+     20,
+     0.48,
+     1.6,
+     -0.6
+    ],
+    [
+     0,
+     180,
+     0.48,
+     1.6,
+     -0.6
+    ]
+   ],
+   "source": "NASA/TM-2015-218675 vol. II, section B.1.6 and the twostage DAVE-ML files"
+  }
+ },
+ "launch": {
+  "mode": "pad",
+  "latitude_deg": 0,
+  "longitude_deg": 0,
+  "time_utc": null,
+  "altitude_m": 0,
+  "azimuth_deg": 90,
+  "elevation_deg": 55.22
+ },
+ "weather": {
+  "source": "standard"
+ },
+ "notes": "Unguided. It is meant to reach a highly elliptical orbit, so only the first stage comes back."
+}

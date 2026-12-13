@@ -1,0 +1,1193 @@
+{
+ "id": "apollo9",
+ "name": "Apollo 9",
+ "date": "3 to 13 March 1969",
+ "summary": "Ten days in Earth orbit: a Saturn V launch, the first crewed flight of the lunar module, eight service engine burns and the return to the Atlantic.",
+ "time_style": "T+",
+ "epoch_utc": "1969-03-03T16:00:00Z",
+ "start_s": 0,
+ "end_s": 867714,
+ "default_speed": 10,
+ "vehicle_label": "Apollo 9",
+ "models": [
+  {
+   "until_s": 163.45,
+   "url": "/models/saturn_v.glb",
+   "length_m": 110.6,
+   "label": "Saturn V"
+  },
+  {
+   "until_s": 198.3,
+   "url": "/models/saturn_v_2.glb",
+   "length_m": 68.5,
+   "label": "Saturn V without its first stage"
+  },
+  {
+   "until_s": 537.18,
+   "url": "/models/saturn_v_2b.glb",
+   "length_m": 57.8,
+   "label": "Saturn V without its first stage"
+  },
+  {
+   "until_s": 9676.0,
+   "url": "/models/saturn_v_3.glb",
+   "length_m": 32.9,
+   "label": "Third stage and Apollo"
+  },
+  {
+   "until_s": 10919.3,
+   "url": "/models/apollo_csm.glb",
+   "length_m": 11.03,
+   "label": "Apollo"
+  },
+  {
+   "until_s": 333576.0,
+   "url": "/models/apollo_docked.glb",
+   "length_m": 17.82,
+   "label": "Apollo and lunar module"
+  },
+  {
+   "until_s": 866163.8,
+   "url": "/models/apollo_csm.glb",
+   "length_m": 11.03,
+   "label": "Apollo"
+  },
+  {
+   "until_s": 867714.0,
+   "url": "/models/apollo_cm.glb",
+   "length_m": 2.73,
+   "label": "Apollo capsule",
+   "tail_first": true
+  }
+ ],
+ "model_note": "The models are from NASA’s 3D library, cut where the stages parted. From the first docking until 4 h 8 min the pair was still attached to the third stage, which is not drawn. After the second docking only Apollo is drawn. The direction each model points in is illustrative.",
+ "paths": [
+  {
+   "id": "vehicle",
+   "label": "Launch and return",
+   "role": "vehicle",
+   "points": [
+    {
+     "t_s": 0.67,
+     "lat_deg": 28.6085,
+     "lon_deg": -80.6041,
+     "alt_m": 59,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 68.2,
+     "lat_deg": 28.616,
+     "lon_deg": -80.5794,
+     "alt_m": 7858,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 85.5,
+     "lat_deg": 28.6282,
+     "lon_deg": -80.5369,
+     "alt_m": 13759,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 134.34,
+     "lat_deg": 28.7339,
+     "lon_deg": -80.1602,
+     "alt_m": 41594,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 162.76,
+     "lat_deg": 28.8695,
+     "lon_deg": -79.6718,
+     "alt_m": 64464,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 163.45,
+     "lat_deg": 28.8735,
+     "lon_deg": -79.6571,
+     "alt_m": 65087,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 536.22,
+     "lat_deg": 31.7982,
+     "lon_deg": -65.0422,
+     "alt_m": 186561,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 537.18,
+     "lat_deg": 31.8064,
+     "lon_deg": -64.9786,
+     "alt_m": 186670,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 664.66,
+     "lat_deg": 32.601,
+     "lon_deg": -55.9293,
+     "alt_m": 191045,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 674.66,
+     "lat_deg": 32.6344,
+     "lon_deg": -55.1658,
+     "alt_m": 191041,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 866650.2,
+     "lat_deg": 33.52,
+     "lon_deg": -99.05,
+     "alt_m": 121920,
+     "alt_basis": "published"
+    },
+    {
+     "t_s": 866692.02,
+     "lat_deg": 33.1388,
+     "lon_deg": -97.0949,
+     "alt_m": 115358,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866733.85,
+     "lat_deg": 32.7276,
+     "lon_deg": -95.1588,
+     "alt_m": 108880,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866775.67,
+     "lat_deg": 32.2879,
+     "lon_deg": -93.2451,
+     "alt_m": 102491,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866817.5,
+     "lat_deg": 31.8215,
+     "lon_deg": -91.3578,
+     "alt_m": 96192,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866859.32,
+     "lat_deg": 31.3307,
+     "lon_deg": -89.5017,
+     "alt_m": 89987,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866901.15,
+     "lat_deg": 30.8182,
+     "lon_deg": -87.6816,
+     "alt_m": 83879,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866942.97,
+     "lat_deg": 30.2872,
+     "lon_deg": -85.903,
+     "alt_m": 77872,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 866984.8,
+     "lat_deg": 29.7413,
+     "lon_deg": -84.1713,
+     "alt_m": 71971,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867026.62,
+     "lat_deg": 29.1845,
+     "lon_deg": -82.4923,
+     "alt_m": 66179,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867068.45,
+     "lat_deg": 28.6212,
+     "lon_deg": -80.8716,
+     "alt_m": 60502,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867110.28,
+     "lat_deg": 28.0561,
+     "lon_deg": -79.3154,
+     "alt_m": 54945,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867152.1,
+     "lat_deg": 27.4945,
+     "lon_deg": -77.8297,
+     "alt_m": 49515,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867193.92,
+     "lat_deg": 26.9419,
+     "lon_deg": -76.4206,
+     "alt_m": 44219,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867235.75,
+     "lat_deg": 26.4038,
+     "lon_deg": -75.0946,
+     "alt_m": 39066,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867277.57,
+     "lat_deg": 25.8865,
+     "lon_deg": -73.8581,
+     "alt_m": 34066,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867319.4,
+     "lat_deg": 25.396,
+     "lon_deg": -72.718,
+     "alt_m": 29229,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867361.22,
+     "lat_deg": 24.9388,
+     "lon_deg": -71.6812,
+     "alt_m": 24571,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867403.05,
+     "lat_deg": 24.5214,
+     "lon_deg": -70.7549,
+     "alt_m": 20109,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867444.88,
+     "lat_deg": 24.1503,
+     "lon_deg": -69.9469,
+     "alt_m": 15866,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867486.7,
+     "lat_deg": 23.8322,
+     "lon_deg": -69.2652,
+     "alt_m": 11871,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867528.53,
+     "lat_deg": 23.5736,
+     "lon_deg": -68.7183,
+     "alt_m": 8167,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867570.35,
+     "lat_deg": 23.3812,
+     "lon_deg": -68.3152,
+     "alt_m": 4821,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867612.18,
+     "lat_deg": 23.2613,
+     "lon_deg": -68.0656,
+     "alt_m": 1958,
+     "alt_basis": "illustrative"
+    },
+    {
+     "t_s": 867654.0,
+     "lat_deg": 23.22,
+     "lon_deg": -67.98,
+     "alt_m": 0,
+     "alt_basis": "published"
+    }
+   ],
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "note": "The launch joins the published ascent points. The return joins the published entry and splashdown positions with a plain smooth curve, so the shape and heights between those two are illustrative."
+  }
+ ],
+ "orbit": {
+  "segments": [
+   {
+    "t_s": 674.66,
+    "a_m": 6563724.06996777,
+    "e": 0.000150257,
+    "i_deg": 32.556690438,
+    "node_deg": 263.716117801,
+    "perigee_deg": 128.299894883,
+    "mean_deg": 317.652060416,
+    "mean_rate": 0.068161145,
+    "node_rate": -6.5681e-05,
+    "perigee_rate": 0.000133102,
+    "label": "After orbit insertion",
+    "apogee_m": 186570.48,
+    "perigee_m": 184607.36,
+    "until": 21546.3
+   },
+   {
+    "t_s": 21546.3,
+    "a_m": 6599387.168000001,
+    "e": 0.002287152,
+    "i_deg": 32.56,
+    "node_deg": 262.363451051,
+    "perigee_deg": 71.995720275,
+    "mean_deg": 359.341969042,
+    "mean_rate": 0.067608739,
+    "node_rate": -6.4027e-05,
+    "perigee_rate": 0.000130589,
+    "label": "First service engine burn",
+    "apogee_m": 236315.2,
+    "perigee_m": 206127.6,
+    "until": 80034.36
+   },
+   {
+    "t_s": 80034.36,
+    "a_m": 6658928.968000002,
+    "e": 0.011375223,
+    "i_deg": 33.46,
+    "node_deg": 263.472572951,
+    "perigee_deg": 79.526396616,
+    "mean_deg": 349.884991948,
+    "mean_rate": 0.066700823,
+    "node_rate": -6.053e-05,
+    "perigee_rate": 0.00012302,
+    "label": "Second service engine burn",
+    "apogee_m": 356510.0,
+    "perigee_m": 205016.4,
+    "until": 91339.15
+   },
+   {
+    "t_s": 91339.15,
+    "a_m": 6736990.767999998,
+    "e": 0.02230815,
+    "i_deg": 33.82,
+    "node_deg": 260.566458866,
+    "perigee_deg": 95.244478641,
+    "mean_deg": 11.459674589,
+    "mean_rate": 0.065542866,
+    "node_rate": -5.6948e-05,
+    "perigee_rate": 0.000116809,
+    "label": "Third service engine burn",
+    "apogee_m": 509114.8,
+    "perigee_m": 208535.2,
+    "until": 102309.24
+   },
+   {
+    "t_s": 102309.24,
+    "a_m": 6736898.167999999,
+    "e": 0.022349692,
+    "i_deg": 33.82,
+    "node_deg": 259.941731724,
+    "perigee_deg": 95.784905491,
+    "mean_deg": 11.178941965,
+    "mean_rate": 0.065544219,
+    "node_rate": -5.6952e-05,
+    "perigee_rate": 0.000116815,
+    "label": "Fourth service engine burn",
+    "apogee_m": 509300.0,
+    "perigee_m": 208164.8,
+    "until": 179265.97
+   },
+   {
+    "t_s": 179265.97,
+    "a_m": 6736249.968000001,
+    "e": 0.022338096,
+    "i_deg": 33.97,
+    "node_deg": 255.109461983,
+    "perigee_deg": 104.35779617,
+    "mean_deg": 16.004503719,
+    "mean_rate": 0.065553342,
+    "node_rate": -5.684e-05,
+    "perigee_rate": 0.000116276,
+    "label": "Lunar module engine fired while docked",
+    "apogee_m": 508559.2,
+    "perigee_m": 207609.2,
+    "until": 196015.53
+   },
+   {
+    "t_s": 196015.53,
+    "a_m": 6616055.167999998,
+    "e": 0.000713809,
+    "i_deg": 33.61,
+    "node_deg": 254.671371162,
+    "perigee_deg": 98.823848667,
+    "mean_deg": 42.4581852,
+    "mean_rate": 0.067350562,
+    "node_rate": -6.2254e-05,
+    "perigee_rate": 0.000125189,
+    "label": "Fifth service engine burn",
+    "apogee_m": 242612.0,
+    "perigee_m": 233166.8,
+    "until": 444308.4
+   },
+   {
+    "t_s": 444308.4,
+    "a_m": 6592627.368000001,
+    "e": 0.002050715,
+    "i_deg": 33.62,
+    "node_deg": 239.205831806,
+    "perigee_deg": 154.306774342,
+    "mean_deg": 180.698309631,
+    "mean_rate": 0.067710259,
+    "node_rate": -6.33e-05,
+    "perigee_rate": 0.000126712,
+    "label": "Sixth service engine burn",
+    "apogee_m": 227981.2,
+    "perigee_m": 200942.0,
+    "until": 610765.26
+   },
+   {
+    "t_s": 610765.26,
+    "a_m": 6705877.168,
+    "e": 0.021058393,
+    "i_deg": 33.51,
+    "node_deg": 229.343637767,
+    "perigee_deg": 140.001302185,
+    "mean_deg": 327.478736309,
+    "mean_rate": 0.066130004,
+    "node_rate": -5.8523e-05,
+    "perigee_rate": -9.342e-06,
+    "label": "Seventh service engine burn",
+    "apogee_m": 468926.4,
+    "perigee_m": 186496.4,
+    "until": 865886.58
+   },
+   {
+    "t_s": 865886.58,
+    "a_m": 6591023.280339412,
+    "e": 0.033769508,
+    "i_deg": 34.464546562,
+    "node_deg": 216.673744397,
+    "perigee_deg": 169.434312861,
+    "mean_deg": 246.041614707,
+    "mean_rate": 0.067655935,
+    "node_rate": -8.4954e-05,
+    "perigee_rate": 0.000123586,
+    "label": "After the deorbit burn",
+    "apogee_m": 444480.0,
+    "perigee_m": -7778.4,
+    "until": 866650.2
+   }
+  ],
+  "source": {
+   "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+   "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+   "page": "Earth orbit phase table"
+  },
+  "note": "The size and tilt of the orbit after each burn are published. Where Apollo was along it is not, so it is calculated: from the published state at insertion, using Earth’s gravity with its equatorial bulge, and fitted to end at the published entry state. The fit changes the orbital speed by 0.11% and turns the plane by 1.9° a day beyond that gravity, to stand in for drag, venting and sideways burns that are not published. In the middle of the flight the place along the orbit can be thousands of kilometres out, and the height can step by up to 21 km at a burn."
+ },
+ "end_of_path_note": "Splashdown. The path ends here.",
+ "records": [
+  {
+   "id": "a-asc-0",
+   "type": "path_point",
+   "title": "Lift-off",
+   "t_s": 0.67,
+   "time_text": "GET 000:00:00",
+   "lat_deg": 28.608,
+   "lon_deg": -80.604,
+   "alt_m": 59,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 0.032 nautical miles up, 80.6041° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-1",
+   "type": "path_point",
+   "title": "Mach 1",
+   "t_s": 68.2,
+   "time_text": "GET 000:01:08",
+   "lat_deg": 28.616,
+   "lon_deg": -80.579,
+   "alt_m": 7858,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 4.243 nautical miles up, 80.5794° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-2",
+   "type": "path_point",
+   "title": "Greatest air load",
+   "t_s": 85.5,
+   "time_text": "GET 000:01:25",
+   "lat_deg": 28.628,
+   "lon_deg": -80.537,
+   "alt_m": 13759,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 7.429 nautical miles up, 80.5369° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-3",
+   "type": "path_point",
+   "title": "First stage centre engine off",
+   "t_s": 134.34,
+   "time_text": "GET 000:02:14",
+   "lat_deg": 28.734,
+   "lon_deg": -80.16,
+   "alt_m": 41594,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 22.459 nautical miles up, 80.1602° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-4",
+   "type": "path_point",
+   "title": "First stage outer engines off",
+   "t_s": 162.76,
+   "time_text": "GET 000:02:42",
+   "lat_deg": 28.87,
+   "lon_deg": -79.672,
+   "alt_m": 64464,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 34.808 nautical miles up, 79.6718° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-5",
+   "type": "path_point",
+   "title": "First stage separates",
+   "t_s": 163.45,
+   "time_text": "GET 000:02:43",
+   "lat_deg": 28.874,
+   "lon_deg": -79.657,
+   "alt_m": 65087,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 35.144 nautical miles up, 79.6571° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-tower",
+   "type": "event",
+   "title": "Launch escape tower jettisoned",
+   "t_s": 198.3,
+   "time_text": "GET 000:03:18",
+   "lat_deg": 29.147,
+   "lon_deg": -78.291,
+   "alt_m": 76444,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only.",
+   "note": "The tower is no longer needed once the vehicle is above most of the air.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-asc-6",
+   "type": "path_point",
+   "title": "Second stage engines off",
+   "t_s": 536.22,
+   "time_text": "GET 000:08:56",
+   "lat_deg": 31.798,
+   "lon_deg": -65.042,
+   "alt_m": 186561,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 100.735 nautical miles up, 65.0422° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-s1c",
+   "type": "impact_estimate",
+   "title": "First stage impact",
+   "t_s": 536.44,
+   "time_text": "GET 000:08:56",
+   "lat_deg": 30.183,
+   "lon_deg": -74.238,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Theoretical, not observed",
+   "note": "A theoretical impact in the source, 346.6 nautical miles downrange.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Saturn Stage Earth Impact",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-22_Saturn_Stage_Earth_Impact.htm",
+    "page": "Apollo 9 column"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-7",
+   "type": "path_point",
+   "title": "Second stage separates",
+   "t_s": 537.18,
+   "time_text": "GET 000:08:57",
+   "lat_deg": 31.806,
+   "lon_deg": -64.979,
+   "alt_m": 186670,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 100.794 nautical miles up, 64.9786° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-8",
+   "type": "path_point",
+   "title": "Third stage engine off",
+   "t_s": 664.66,
+   "time_text": "GET 000:11:04",
+   "lat_deg": 32.601,
+   "lon_deg": -55.929,
+   "alt_m": 191045,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 103.156 nautical miles up, 55.9293° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-asc-9",
+   "type": "path_point",
+   "title": "Orbit insertion",
+   "t_s": 674.66,
+   "time_text": "GET 000:11:14",
+   "lat_deg": 32.634,
+   "lon_deg": -55.166,
+   "alt_m": 191041,
+   "position_basis": "published",
+   "accuracy": "Published to 0.0001° and 0.001 nautical miles",
+   "note": "Published position in the ascent table: 103.154 nautical miles up, 55.1658° west.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Ascent Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09d_Ascent_Phase.htm",
+    "page": "Ascent phase table"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-s2",
+   "type": "impact_estimate",
+   "title": "Second stage impact",
+   "t_s": 1205.35,
+   "time_text": "GET 000:20:05",
+   "lat_deg": 31.462,
+   "lon_deg": -34.041,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Theoretical, not observed",
+   "note": "A theoretical impact in the source, 2,413 nautical miles downrange.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Saturn Stage Earth Impact",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-22_Saturn_Stage_Earth_Impact.htm",
+    "page": "Apollo 9 column"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-sep",
+   "type": "event",
+   "title": "Apollo separates from the third stage",
+   "t_s": 9676.0,
+   "time_text": "GET 002:41:16",
+   "lat_deg": -10.32,
+   "lon_deg": 164.988,
+   "alt_m": 187112,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The command and service module pulls away, then turns to face the lunar module, which is still inside the third stage.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-dock",
+   "type": "event",
+   "title": "First docking with the lunar module",
+   "t_s": 10919.3,
+   "time_text": "GET 003:01:59",
+   "lat_deg": 29.502,
+   "lon_deg": -122.132,
+   "alt_m": 190310,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The first flight of a crewed lunar module begins. Apollo docks with it while it is still attached to the third stage.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-eject",
+   "type": "event",
+   "title": "Apollo and the lunar module leave the third stage",
+   "t_s": 14889.0,
+   "time_text": "GET 004:08:09",
+   "lat_deg": -12.367,
+   "lon_deg": 139.376,
+   "alt_m": 187443,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The docked pair is released from the third stage, which is later sent out of Earth orbit.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps1",
+   "type": "event",
+   "title": "First service engine burn",
+   "t_s": 21546.3,
+   "time_text": "GET 005:59:06",
+   "lat_deg": 30.819,
+   "lon_deg": -160.749,
+   "alt_m": 211737,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 127.6 by 111.3 nautical miles, tilted 32.56°.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps2",
+   "type": "event",
+   "title": "Second service engine burn",
+   "t_s": 80034.36,
+   "time_text": "GET 022:13:54",
+   "lat_deg": 31.186,
+   "lon_deg": -46.671,
+   "alt_m": 211949,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 192.5 by 110.7 nautical miles, tilted 33.46°.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps3",
+   "type": "event",
+   "title": "Third service engine burn",
+   "t_s": 91339.15,
+   "time_text": "GET 025:22:19",
+   "lat_deg": 32.283,
+   "lon_deg": -51.839,
+   "alt_m": 217761,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 274.9 by 112.6 nautical miles, tilted 33.82°.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps4",
+   "type": "event",
+   "title": "Fourth service engine burn",
+   "t_s": 102309.24,
+   "time_text": "GET 028:25:09",
+   "lat_deg": 32.234,
+   "lon_deg": -98.011,
+   "alt_m": 217229,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 275.0 by 112.4 nautical miles, tilted 33.82°.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-dps",
+   "type": "event",
+   "title": "Lunar module engine fired while docked",
+   "t_s": 179265.97,
+   "time_text": "GET 049:47:45",
+   "lat_deg": 28.745,
+   "lon_deg": -49.109,
+   "alt_m": 218649,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "A 6 minute firing of the descent engine with the two craft joined. Published orbit afterwards: 274.6 by 112.1 nautical miles.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps5",
+   "type": "event",
+   "title": "Fifth service engine burn",
+   "t_s": 196015.53,
+   "time_text": "GET 054:26:55",
+   "lat_deg": 20.352,
+   "lon_deg": -99.223,
+   "alt_m": 237004,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Brings the orbit down for the rendezvous. Published orbit afterwards: 131.0 by 125.9 nautical miles.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-eva",
+   "type": "event",
+   "title": "Spacewalk outside the lunar module",
+   "t_s": 263220.0,
+   "time_text": "GET 073:07:00",
+   "lat_deg": -2.295,
+   "lon_deg": -173.95,
+   "alt_m": 239669,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The lunar module pilot stands on the porch and tests the Moon suit and backpack.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-undock",
+   "type": "event",
+   "title": "Lunar module undocks",
+   "t_s": 333576.0,
+   "time_text": "GET 092:39:36",
+   "lat_deg": 29.772,
+   "lon_deg": -50.072,
+   "alt_m": 240303,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The two craft fly separately. The lunar module is not drawn on its own path.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-stage",
+   "type": "event",
+   "title": "Lunar module drops its descent stage",
+   "t_s": 346566.54,
+   "time_text": "GET 096:16:06",
+   "lat_deg": -20.923,
+   "lon_deg": 50.924,
+   "alt_m": 241623,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The source gives this as the approximate time of descent stage jettison.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-redock",
+   "type": "event",
+   "title": "Lunar module docks again",
+   "t_s": 356546.0,
+   "time_text": "GET 099:02:26",
+   "lat_deg": 3.748,
+   "lon_deg": -31.867,
+   "alt_m": 235254,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The ascent stage returns after more than six hours apart.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-lmjet",
+   "type": "event",
+   "title": "Lunar module ascent stage jettisoned",
+   "t_s": 364965.0,
+   "time_text": "GET 101:22:45",
+   "lat_deg": 11.617,
+   "lon_deg": 135.949,
+   "alt_m": 239496,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Its engine is then burned until the propellant runs out.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps6",
+   "type": "event",
+   "title": "Sixth service engine burn",
+   "t_s": 444308.4,
+   "time_text": "GET 123:25:08",
+   "lat_deg": -13.616,
+   "lon_deg": 120.383,
+   "alt_m": 229185,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 123.1 by 108.5 nautical miles.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-sps7",
+   "type": "event",
+   "title": "Seventh service engine burn",
+   "t_s": 610765.26,
+   "time_text": "GET 169:39:25",
+   "lat_deg": 32.192,
+   "lon_deg": -94.573,
+   "alt_m": 215586,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "Published orbit afterwards: 253.2 by 100.7 nautical miles.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-deorbit",
+   "type": "event",
+   "title": "Deorbit burn",
+   "t_s": 865886.58,
+   "time_text": "GET 240:31:26",
+   "lat_deg": 26.63,
+   "lon_deg": -155.773,
+   "alt_m": 313683,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The eighth service engine burn, after 151 orbits. It came one orbit later than planned because of weather in the recovery area.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Earth Orbit Phase",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09e_Earth_Orbit_Phase.htm",
+    "page": "Earth orbit phase table"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-smsep",
+   "type": "event",
+   "title": "Service module separates",
+   "t_s": 866163.8,
+   "time_text": "GET 240:36:03",
+   "lat_deg": 32.39,
+   "lon_deg": -136.822,
+   "alt_m": 246585,
+   "position_basis": "calculated",
+   "accuracy": "Worked out from the published size and tilt of the orbit. It can be thousands of kilometres out.",
+   "note": "The command module goes on alone and turns its heat shield forward.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-entry",
+   "type": "path_point",
+   "title": "Entry",
+   "t_s": 866650.2,
+   "time_text": "GET 240:44:10",
+   "lat_deg": 33.52,
+   "lon_deg": -99.05,
+   "alt_m": 121920,
+   "position_basis": "published",
+   "accuracy": "Published to 0.01° (about 1 km). The height is the usual 400,000 ft entry height.",
+   "note": "Published entry position, at 25,894 ft/s and 1.74° below the horizontal.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Entry, Splashdown and Recovery",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-40_Entry_Splashdown_and_Recovery.htm",
+    "page": "Apollo 9 column"
+   },
+   "phase": "flight"
+  },
+  {
+   "id": "a-black",
+   "type": "event",
+   "title": "Radio blackout starts",
+   "t_s": 866821.0,
+   "time_text": "GET 240:47:01",
+   "lat_deg": 31.78,
+   "lon_deg": -91.202,
+   "alt_m": 95673,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only.",
+   "note": "Hot gas around the capsule blocks radio until 240:50:43.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-drogue",
+   "type": "event",
+   "title": "Drogue parachutes open",
+   "t_s": 867307.8,
+   "time_text": "GET 240:55:07",
+   "lat_deg": 25.532,
+   "lon_deg": -73.034,
+   "alt_m": 30570,
+   "position_basis": "interpolated",
+   "accuracy": "The source gives a time only.",
+   "note": "The main parachutes follow at 240:55:59.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Apollo 9 Timeline",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_09f_Timeline.htm",
+    "page": "Timeline"
+   },
+   "phase": "flight",
+   "cls": "mission"
+  },
+  {
+   "id": "a-splash",
+   "type": "recovery",
+   "title": "Splashdown",
+   "t_s": 867654.0,
+   "time_text": "GET 241:00:54",
+   "lat_deg": 23.22,
+   "lon_deg": -67.98,
+   "alt_m": 0,
+   "position_basis": "published",
+   "accuracy": "Estimated position, published to 0.01° (about 1 km)",
+   "note": "Estimated by the source as 23.22° north, 67.98° west, about 2.7 nautical miles from the target and 3 from the recovery ship USS Guadalcanal.",
+   "source": {
+    "title": "NASA SP-4029, Apollo by the Numbers: Entry, Splashdown and Recovery",
+    "url": "https://www.nasa.gov/wp-content/uploads/static/history/SP-4029/Apollo_18-40_Entry_Splashdown_and_Recovery.htm",
+    "page": "Apollo 9 column"
+   },
+   "phase": "flight"
+  }
+ ],
+ "coverage": "Records are the main events, the ascent table and the published impacts and landing. The source lists many more crew activities.",
+ "practice": {
+  "mass_kg": null,
+  "note": "Nothing like this happened on Apollo 9."
+ },
+ "home": {
+  "lat_deg": 20,
+  "lon_deg": -60,
+  "range_m": 19000000.0
+ }
+}

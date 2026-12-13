@@ -1,0 +1,23 @@
+{
+ "version": 2,
+ "name": "Two-stage sounding rocket (example)",
+ "purpose": "design",
+ "configuration": "multistage",
+ "notes": "Example with made-up round numbers. It does not describe a rocket that was built or flown.",
+ "vehicle": {"name": "Example sounder", "components": [
+  {"id": "booster", "name": "First stage", "type": "booster", "stage": 1, "length_m": 1.6, "diameter_m": 0.16, "dry_mass_kg": 9.0,
+   "motor": {"method": "isp", "propellant": {"state": "solid"}, "propellant_mass_kg": 8.0, "burn_duration_s": 4.0, "isp_s": 210, "reference": "sea_level", "exit_area_m2": 0.004, "ignition": {"kind": "time", "time_s": 0}},
+   "fins": {"count": 4, "root_chord_m": 0.3, "tip_chord_m": 0.15, "span_m": 0.2, "sweep_m": 0.15, "position_m": 0.0},
+   "parachute": {"drag_area_m2": 2.2, "trigger": {"kind": "altitude", "altitude_m": 1900, "direction": "down"}},
+   "separation": {"trigger": {"kind": "after", "event": "burnout", "component": "booster", "delay_s": 1.0}, "speed_mps": 2.0}},
+  {"id": "sustainer", "name": "Second stage", "type": "upper", "stage": 2, "length_m": 1.5, "diameter_m": 0.12, "dry_mass_kg": 6.0,
+   "motor": {"method": "isp", "propellant": {"state": "solid"}, "propellant_mass_kg": 4.0, "burn_duration_s": 5.0, "isp_s": 215, "reference": "sea_level", "exit_area_m2": 0.002, "ignition": {"kind": "after", "event": "separation", "component": "booster", "delay_s": 1.5}},
+   "fins": {"count": 4, "root_chord_m": 0.2, "tip_chord_m": 0.1, "span_m": 0.13, "sweep_m": 0.1, "position_m": 0.0}},
+  {"id": "payload", "name": "Payload bay", "type": "payload_bay", "stage": 2, "length_m": 0.6, "diameter_m": 0.12, "dry_mass_kg": 3.0,
+   "parachute": {"drag_area_m2": 1.6, "trigger": {"kind": "altitude", "altitude_m": 2200, "direction": "down"}}},
+  {"id": "nose", "name": "Nose cone", "type": "nose", "stage": 2, "length_m": 0.5, "diameter_m": 0.12, "shape": "ogive", "dry_mass_kg": 1.5}
+ ]},
+ "launch": {"mode": "pad", "latitude_deg": 32.99, "longitude_deg": -106.97, "altitude_m": 1400, "azimuth_deg": 0, "elevation_deg": 86, "rail_length_m": 6},
+ "landing_height_m": 1400,
+ "weather": {"source": "noaa_gfs"}
+}
