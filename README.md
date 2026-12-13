@@ -1,3 +1,21 @@
+## NOTE 
+# There is a live link here: https://trylegion.onrender.com/
+# However it is incredibly slow (I'm broke, got no money for a better server), so if you truly want to test the capabilities of one of the most sophisticated physics simulations I've made, I suggest running it on local host, it is really easy to do:
+
+1. Click Code --> Download Zip --> Extract Zip
+2. Make sure you have python 3.12 or newer here <https://www.python.org/downloads/windows/>
+3. Make sure you have node.js 22 or newer here <https://nodejs.org/en/download>
+4. Find your extracted zip, and right click press copy path
+5. Open powershell type:
+  cd
+  then paste in your copied path, it should look something like this: cd "C:\Users\Sam\Downloads\ASLegion-main"
+6. Then type this to start legion:
+  powershell -ExecutionPolicy Bypass -File .\start.ps1
+7. Open <http://localhost:8317> if it hasn't already opened (type or copy paste into browser)
+
+# I suggest doing this because, this genuinely has a brand new sophisticated physics and math simulation that I built, but it wasn't really optimized for servers with 200mb of ram, so if you REALLY want to test every single aspect of my website, I highly suggest doing this.
+# Thanks for your cooporation
+
 # Legion
 
 Build it. Simulate it. Follow every part. Estimate where it lands.
